@@ -1,0 +1,5191 @@
+{
+  "stores": [
+    {
+      "id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+      "name": "Mayuri Foods - Redmond Town Center",
+      "chain": "mayuri",
+      "address": "7225 170th Ave NE #101, Redmond, WA 98052",
+      "phone": "(425) 869-6197",
+      "website": "https://mayuriseattle.com",
+      "online": true,
+      "lat": 47.6697,
+      "lon": -122.1194,
+      "rating": 4.1,
+      "reviews": 5,
+      "comment": "Best selection of South Indian groceries in Redmond. Fresh curry leaves and drumsticks always available. The Mercato online ordering is convenient."
+    },
+    {
+      "id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+      "name": "Mayuri Foods - Overlake",
+      "chain": "mayuri",
+      "address": "2010 148th Ave NE Suite 160, Redmond, WA 98052",
+      "phone": "(425) 861-3800",
+      "website": "https://mayuriseattle.com",
+      "online": true,
+      "lat": 47.6318,
+      "lon": -122.1426,
+      "rating": 4.1,
+      "reviews": 5,
+      "comment": "Best selection of South Indian groceries in Redmond. Fresh curry leaves and drumsticks always available. The Mercato online ordering is convenient."
+    },
+    {
+      "id": "8a1b8d40-c805-4afc-95c3-804e230b14b0",
+      "name": "Apna Bazar - Redmond",
+      "chain": "apna_bazaar",
+      "address": "17256 Redmond Way, Redmond, WA 98052",
+      "phone": "(425) 644-6887",
+      "website": "https://apnabazarstores.com",
+      "online": true,
+      "lat": 47.6738,
+      "lon": -122.1185,
+      "rating": 4.0,
+      "reviews": 4,
+      "comment": "Best prices in the area for everyday items. Their online store is improving. Love the variety of regional products."
+    },
+    {
+      "id": "c902a532-146b-4c20-a03b-06fc9bef57c4",
+      "name": "Apna Bazar - Bellevue",
+      "chain": "apna_bazaar",
+      "address": "2245 148th Ave NE, Bellevue, WA 98007",
+      "phone": null,
+      "website": "https://apnabazarstores.com",
+      "online": true,
+      "lat": 47.6229,
+      "lon": -122.1557,
+      "rating": 4.0,
+      "reviews": 4,
+      "comment": "Best prices in the area for everyday items. Their online store is improving. Love the variety of regional products."
+    },
+    {
+      "id": "fec297a6-f6fe-4e44-a351-1ae925c2c856",
+      "name": "India Supermarket - Bellevue",
+      "chain": "india_supermarket",
+      "address": "14625 NE 20th St, Bellevue, WA 98007",
+      "phone": "(425) 644-4400",
+      "website": null,
+      "online": false,
+      "lat": 47.6315,
+      "lon": -122.1476,
+      "rating": 3.8,
+      "reviews": 3,
+      "comment": "Hidden gem in Bellevue. Excellent fresh produce — the vegetables are always fresh. Feels like shopping in India."
+    },
+    {
+      "id": "d8aaaf0f-9f46-41a8-9181-aae1a904d16f",
+      "name": "India Supermarket - Bothell",
+      "chain": "india_supermarket",
+      "address": "18001 Bothell Everett Hwy Suite 103, Bothell, WA 98012",
+      "phone": "(425) 286-2097",
+      "website": null,
+      "online": false,
+      "lat": 47.7977,
+      "lon": -122.202,
+      "rating": 3.8,
+      "reviews": 3,
+      "comment": "Hidden gem in Bellevue. Excellent fresh produce — the vegetables are always fresh. Feels like shopping in India."
+    },
+    {
+      "id": "426646e8-0799-420d-8938-7182e4f355e7",
+      "name": "Swagath Indian Grocery - Bellevue",
+      "chain": "swagath",
+      "address": "14504 NE 20th St, Bellevue, WA 98007",
+      "phone": "(425) 214-5800",
+      "website": "https://www.swagathstores.com",
+      "online": true,
+      "lat": 47.6315,
+      "lon": -122.149,
+      "rating": 4.0,
+      "reviews": 3,
+      "comment": "Amazing combination of grocery store and restaurant. The fresh samosas and dosas are incredible. Grocery selection is solid."
+    },
+    {
+      "id": "9e6b20f7-bb58-4232-b2b2-c98f970c15ed",
+      "name": "Shalimar Grocery - Redmond",
+      "chain": "shalimar",
+      "address": "16425 NE 80th St, Redmond, WA 98052",
+      "phone": "(425) 881-7487",
+      "website": "https://shalimargroceries.com",
+      "online": false,
+      "lat": 47.6732,
+      "lon": -122.1218,
+      "rating": 4.0,
+      "reviews": 3,
+      "comment": "Best halal meat in Redmond, hands down. Fresh chicken and goat cuts. The marinated kebab options are excellent."
+    },
+    {
+      "id": "41d5a237-230c-4f19-a474-0fa965c6814a",
+      "name": "India Metro Hypermarket - Bellevue",
+      "chain": "india_metro",
+      "address": "653 156th Ave NE, Bellevue, WA 98007",
+      "phone": "(425) 643-3992",
+      "website": "https://indiametrohypermarket.com",
+      "online": false,
+      "lat": 47.62,
+      "lon": -122.132,
+      "rating": 3.8,
+      "reviews": 3,
+      "comment": "Large store with good variety. Part of a national chain so they have consistent stock. Prices are competitive."
+    },
+    {
+      "id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+      "name": "Spice SPC Indian Grocery - Seattle",
+      "chain": "spice_spc",
+      "address": "2108 E Denny Way, Seattle, WA 98122",
+      "phone": null,
+      "website": "https://spicespc.com",
+      "online": true,
+      "lat": 47.6188,
+      "lon": -122.31,
+      "rating": 3.8,
+      "reviews": 2,
+      "comment": "Nice little store in Capitol Hill. Good for quick grocery runs. The kitchen serves tasty food too. 10% off first order online!"
+    },
+    {
+      "id": "fabc1704-0046-4f12-be3c-24845932636e",
+      "name": "Paradise Biryani - Redmond",
+      "chain": "paradise_biryani",
+      "address": "15446 NE 24th St, Redmond, WA 98052",
+      "phone": "(425) 503-9292",
+      "website": "https://www.paradisebiryani.com",
+      "online": true,
+      "lat": 47.6318,
+      "lon": -122.143,
+      "rating": 4.0,
+      "reviews": 3,
+      "comment": "Authentic Hyderabadi biryani — the chicken dum biryani is perfectly layered with saffron rice. Best biryani on the Eastside."
+    },
+    {
+      "id": "71ba6333-9111-42f6-9758-69c2b7442464",
+      "name": "Bawarchi Biryanis - Bellevue",
+      "chain": "bawarchi",
+      "address": "15600 NE 8th St Suite B-7, Bellevue, WA 98008",
+      "phone": "(425) 643-4700",
+      "website": "https://www.bawarchibiryanis.com",
+      "online": true,
+      "lat": 47.6229,
+      "lon": -122.135,
+      "rating": 4.0,
+      "reviews": 3,
+      "comment": "Best goat biryani in the area. The meat is tender and perfectly spiced. A bit pricier but worth it."
+    },
+    {
+      "id": "c671918d-8f50-455c-9e02-50f06b2ba767",
+      "name": "Kanishka Cuisine - Redmond",
+      "chain": "kanishka",
+      "address": "15015 Main St Suite 110, Redmond, WA 98052",
+      "phone": "(425) 869-5559",
+      "website": "https://www.kanishkacuisine.com",
+      "online": true,
+      "lat": 47.67,
+      "lon": -122.12,
+      "rating": 4.2,
+      "reviews": 3,
+      "comment": "Best North Indian restaurant in Redmond. Butter chicken and naan are incredible. Great for family dinners."
+    },
+    {
+      "id": "2d4fcad0-1ae1-4479-bfae-2fef897a4188",
+      "name": "Chaat House - Redmond",
+      "chain": "chaat_house",
+      "address": "17218 Redmond Way, Redmond, WA 98052",
+      "phone": "(425) 284-5752",
+      "website": null,
+      "online": false,
+      "lat": 47.6738,
+      "lon": -122.1188,
+      "rating": 3.8,
+      "reviews": 2,
+      "comment": "Best value for South Indian food in Redmond. Samosas are crispy and cheap. Dosas are solid for the price."
+    },
+    {
+      "id": "b6fd66f3-4749-4ca4-b07d-8baa718fbb73",
+      "name": "Biryani Bowl - Redmond",
+      "chain": "biryani_bowl",
+      "address": "15446 NE 24th St, Redmond, WA 98052",
+      "phone": null,
+      "website": "https://biryanibowlwa.com",
+      "online": true,
+      "lat": 47.6318,
+      "lon": -122.1435,
+      "rating": 4.0,
+      "reviews": 3,
+      "comment": "Best value biryani in Redmond! Chicken dum biryani at $15.99 is generous. Family packs under $35 are perfect for parties."
+    },
+    {
+      "id": "adcacdbd-35ad-437d-9a14-85e387251923",
+      "name": "Dosa House - Bellevue",
+      "chain": "dosa_house",
+      "address": "15259 NE Bel Red Rd, Bellevue, WA 98007",
+      "phone": "(206) 222-0887",
+      "website": null,
+      "online": false,
+      "lat": 47.628,
+      "lon": -122.14,
+      "rating": 4.3,
+      "reviews": 3,
+      "comment": "40+ dosa varieties and the cheapest prices in the area! Masala dosa at $8.99 is unbeatable. Pure vegetarian."
+    },
+    {
+      "id": "35b4b016-8bc5-49f0-80cf-0acae73a2813",
+      "name": "Biryani and Pizza House - Redmond",
+      "chain": "biryani_pizza_house",
+      "address": "16564 Cleveland St, Redmond, WA 98052",
+      "phone": null,
+      "website": "https://biryanihouseredmond.com",
+      "online": true,
+      "lat": 47.67,
+      "lon": -122.121,
+      "rating": 3.8,
+      "reviews": 2,
+      "comment": "Authentic Hyderabadi dum biryani cooked with 30+ spices for 90 minutes. The gongura biryani is unique."
+    },
+    {
+      "id": "8fc26362-8229-48ea-9e3d-bf301aa38d0d",
+      "name": "Bommarillu Biryanis - Redmond",
+      "chain": "bommarillu",
+      "address": "17020 Avondale Way, Redmond, WA 98052",
+      "phone": null,
+      "website": "https://bommarillubiryani.com",
+      "online": true,
+      "lat": 47.674,
+      "lon": -122.105,
+      "rating": 3.8,
+      "reviews": 2,
+      "comment": "Great delivery-focused biryani spot. The Bommarillu special boneless chicken biryani is worth the premium."
+    },
+    {
+      "id": "508024d0-fe0e-4a52-85b5-84fbd9aeb465",
+      "name": "Halal Meats - Bellevue",
+      "chain": "halal_meats",
+      "address": "14625 NE 24th St, Bellevue, WA 98007",
+      "phone": "(425) 213-1120",
+      "website": "https://halalmeatswa.com",
+      "online": true,
+      "lat": 47.632,
+      "lon": -122.1476,
+      "rating": 4.2,
+      "reviews": 3,
+      "comment": "The best halal butcher on the Eastside. 20+ years in business. Hand-slaughtered halal. Goat at $12/lb is fair."
+    },
+    {
+      "id": "4617d581-67f6-499b-a902-57158882ad5a",
+      "name": "Taste of Hyderabad - Redmond",
+      "chain": "taste_of_hyderabad",
+      "address": "2010 148th Ave NE, Redmond, WA 98052",
+      "phone": "(425) 799-0100",
+      "website": "https://tohredmond.com",
+      "online": true,
+      "lat": 47.6318,
+      "lon": -122.1426,
+      "rating": 4.2,
+      "reviews": 2,
+      "comment": "15 different biryani varieties — the most authentic Hyderabadi biryani in Redmond. Dum biryani is perfectly layered."
+    },
+    {
+      "id": "9ac7ec2c-6b69-4796-b924-f9e011354cc6",
+      "name": "Anjappar Chettinad - Bellevue",
+      "chain": "anjappar",
+      "address": "14625 NE 24th St, Bellevue, WA 98007",
+      "phone": null,
+      "website": "https://seattleanjappar.com",
+      "online": true,
+      "lat": 47.632,
+      "lon": -122.1476,
+      "rating": 4.2,
+      "reviews": 2,
+      "comment": "Best Chettinad food in Seattle area. Chicken Chettinad is spicy and flavorful. Dosas are crispy and authentic."
+    }
+  ],
+  "products": [
+    {
+      "name": "mango lassi",
+      "category": "beverages",
+      "aliases": [
+        "aam lassi",
+        "mango yogurt drink",
+        "lassi mango"
+      ],
+      "unit": "glass",
+      "thumbnail": "🥫",
+      "cheapest_store": "Mayuri Foods - Redmond Town Center",
+      "cheapest_price": 3.49,
+      "savings": 1.5,
+      "prices": [
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Mango Lassi",
+          "price": 3.49,
+          "unit": "glass"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Mango Lassi",
+          "price": 3.49,
+          "unit": "glass"
+        },
+        {
+          "store_id": "2d4fcad0-1ae1-4479-bfae-2fef897a4188",
+          "raw_name": "Mango Lassi",
+          "price": 3.49,
+          "unit": "glass"
+        },
+        {
+          "store_id": "adcacdbd-35ad-437d-9a14-85e387251923",
+          "raw_name": "Mango Lassi",
+          "price": 3.49,
+          "unit": "glass"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Mango Lassi",
+          "price": 3.99,
+          "unit": "glass"
+        },
+        {
+          "store_id": "fabc1704-0046-4f12-be3c-24845932636e",
+          "raw_name": "Mango Lassi",
+          "price": 3.99,
+          "unit": "glass"
+        },
+        {
+          "store_id": "b6fd66f3-4749-4ca4-b07d-8baa718fbb73",
+          "raw_name": "Mango Lassi",
+          "price": 3.99,
+          "unit": "glass"
+        },
+        {
+          "store_id": "c671918d-8f50-455c-9e02-50f06b2ba767",
+          "raw_name": "Mango Lassi",
+          "price": 4.99,
+          "unit": "glass"
+        }
+      ]
+    },
+    {
+      "name": "mango shake",
+      "category": "beverages",
+      "aliases": [
+        "mango milkshake",
+        "mango smoothie",
+        "aam shake"
+      ],
+      "unit": "glass",
+      "thumbnail": "🥭",
+      "cheapest_store": "Chaat House - Redmond",
+      "cheapest_price": 3.99,
+      "savings": 1.5,
+      "prices": [
+        {
+          "store_id": "2d4fcad0-1ae1-4479-bfae-2fef897a4188",
+          "raw_name": "Mango Shake",
+          "price": 3.99,
+          "unit": "glass"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Mango Shake",
+          "price": 4.49,
+          "unit": "glass"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Mango Milkshake",
+          "price": 4.99,
+          "unit": "glass"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Mango Milkshake",
+          "price": 4.99,
+          "unit": "glass"
+        },
+        {
+          "store_id": "c671918d-8f50-455c-9e02-50f06b2ba767",
+          "raw_name": "Mango Smoothie",
+          "price": 5.49,
+          "unit": "glass"
+        }
+      ]
+    },
+    {
+      "name": "masala chai",
+      "category": "beverages",
+      "aliases": [
+        "chai",
+        "indian tea",
+        "cutting chai",
+        "adrak chai",
+        "ginger tea"
+      ],
+      "unit": "cup",
+      "thumbnail": "☕",
+      "cheapest_store": "Chaat House - Redmond",
+      "cheapest_price": 1.99,
+      "savings": 1.5,
+      "prices": [
+        {
+          "store_id": "2d4fcad0-1ae1-4479-bfae-2fef897a4188",
+          "raw_name": "Chai",
+          "price": 1.99,
+          "unit": "cup"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Masala Chai",
+          "price": 2.49,
+          "unit": "cup"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Masala Chai",
+          "price": 2.49,
+          "unit": "cup"
+        },
+        {
+          "store_id": "adcacdbd-35ad-437d-9a14-85e387251923",
+          "raw_name": "Filter Coffee / Chai",
+          "price": 2.49,
+          "unit": "cup"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Masala Chai",
+          "price": 2.99,
+          "unit": "cup"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Masala Chai",
+          "price": 3.49,
+          "unit": "cup"
+        }
+      ]
+    },
+    {
+      "name": "sweet lassi",
+      "category": "beverages",
+      "aliases": [
+        "meethi lassi",
+        "plain lassi",
+        "punjabi lassi"
+      ],
+      "unit": "glass",
+      "thumbnail": "🥛",
+      "cheapest_store": "Mayuri Foods - Redmond Town Center",
+      "cheapest_price": 2.99,
+      "savings": 1.0,
+      "prices": [
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Meethi Lassi",
+          "price": 2.99,
+          "unit": "glass"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Meethi Lassi",
+          "price": 2.99,
+          "unit": "glass"
+        },
+        {
+          "store_id": "2d4fcad0-1ae1-4479-bfae-2fef897a4188",
+          "raw_name": "Sweet Lassi",
+          "price": 2.99,
+          "unit": "glass"
+        },
+        {
+          "store_id": "adcacdbd-35ad-437d-9a14-85e387251923",
+          "raw_name": "Sweet Lassi",
+          "price": 2.99,
+          "unit": "glass"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Sweet Lassi",
+          "price": 3.49,
+          "unit": "glass"
+        },
+        {
+          "store_id": "c671918d-8f50-455c-9e02-50f06b2ba767",
+          "raw_name": "Sweet Lassi",
+          "price": 3.99,
+          "unit": "glass"
+        }
+      ]
+    },
+    {
+      "name": "biryani family pack",
+      "category": "biryani",
+      "aliases": [
+        "biryani party tray",
+        "biryani large",
+        "family biryani",
+        "biryani for 4"
+      ],
+      "unit": "tray",
+      "thumbnail": "🍲",
+      "cheapest_store": "Biryani Bowl - Redmond",
+      "cheapest_price": 28.99,
+      "savings": 21.0,
+      "prices": [
+        {
+          "store_id": "b6fd66f3-4749-4ca4-b07d-8baa718fbb73",
+          "raw_name": "Family Pack Chicken Biryani",
+          "price": 28.99,
+          "unit": "tray"
+        },
+        {
+          "store_id": "8fc26362-8229-48ea-9e3d-bf301aa38d0d",
+          "raw_name": "Family Pack Chicken",
+          "price": 33.59,
+          "unit": "tray"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Chicken Biryani Party Tray",
+          "price": 36.99,
+          "unit": "tray"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Chicken Biryani Party Tray",
+          "price": 36.99,
+          "unit": "tray"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Biryani Family Pack",
+          "price": 39.99,
+          "unit": "tray"
+        },
+        {
+          "store_id": "fabc1704-0046-4f12-be3c-24845932636e",
+          "raw_name": "Family Chicken Biryani (serves 4)",
+          "price": 44.99,
+          "unit": "tray"
+        },
+        {
+          "store_id": "71ba6333-9111-42f6-9758-69c2b7442464",
+          "raw_name": "Party Tray Chicken Biryani",
+          "price": 49.99,
+          "unit": "tray"
+        }
+      ]
+    },
+    {
+      "name": "chicken 65 biryani",
+      "category": "biryani",
+      "aliases": [
+        "chicken65 biryani",
+        "65 biryani",
+        "boneless chicken biryani"
+      ],
+      "unit": "serving",
+      "thumbnail": "🍛",
+      "cheapest_store": "Paradise Biryani - Redmond",
+      "cheapest_price": 13.99,
+      "savings": 5.0,
+      "prices": [
+        {
+          "store_id": "fabc1704-0046-4f12-be3c-24845932636e",
+          "raw_name": "Chicken 65 Biryani",
+          "price": 13.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "b6fd66f3-4749-4ca4-b07d-8baa718fbb73",
+          "raw_name": "Chicken 65 Biryani (Boneless)",
+          "price": 16.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "71ba6333-9111-42f6-9758-69c2b7442464",
+          "raw_name": "Chicken 65 Biryani",
+          "price": 16.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "4617d581-67f6-499b-a902-57158882ad5a",
+          "raw_name": "Chicken 65 Biryani",
+          "price": 17.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Chicken 65 Biryani",
+          "price": 18.0,
+          "unit": "serving"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Chicken 65 Biryani",
+          "price": 18.0,
+          "unit": "serving"
+        },
+        {
+          "store_id": "35b4b016-8bc5-49f0-80cf-0acae73a2813",
+          "raw_name": "Chicken 65 Biryani",
+          "price": 18.99,
+          "unit": "serving"
+        }
+      ]
+    },
+    {
+      "name": "chicken biryani",
+      "category": "biryani",
+      "aliases": [
+        "hyderabadi biryani",
+        "dum biryani",
+        "chicken dum biryani",
+        "biryani chicken",
+        "murgh biryani"
+      ],
+      "unit": "serving",
+      "thumbnail": "🍛",
+      "cheapest_store": "Paradise Biryani - Redmond",
+      "cheapest_price": 12.99,
+      "savings": 5.7,
+      "prices": [
+        {
+          "store_id": "fabc1704-0046-4f12-be3c-24845932636e",
+          "raw_name": "Chicken Dum Biryani",
+          "price": 12.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Chicken Biryani",
+          "price": 12.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Chicken Biryani",
+          "price": 13.49,
+          "unit": "serving"
+        },
+        {
+          "store_id": "71ba6333-9111-42f6-9758-69c2b7442464",
+          "raw_name": "Chicken Dum Biryani",
+          "price": 14.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "c671918d-8f50-455c-9e02-50f06b2ba767",
+          "raw_name": "Chicken Biryani",
+          "price": 15.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "b6fd66f3-4749-4ca4-b07d-8baa718fbb73",
+          "raw_name": "Chicken Dum Biryani",
+          "price": 15.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "35b4b016-8bc5-49f0-80cf-0acae73a2813",
+          "raw_name": "Hyderabadi Chicken Biryani",
+          "price": 15.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "4617d581-67f6-499b-a902-57158882ad5a",
+          "raw_name": "Hyderabadi Chicken Biryani",
+          "price": 16.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Chicken Dum Biryani",
+          "price": 18.0,
+          "unit": "serving"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Chicken Dum Biryani",
+          "price": 18.0,
+          "unit": "serving"
+        },
+        {
+          "store_id": "8fc26362-8229-48ea-9e3d-bf301aa38d0d",
+          "raw_name": "Chicken Dum Biryani",
+          "price": 18.69,
+          "unit": "serving"
+        }
+      ]
+    },
+    {
+      "name": "goat biryani",
+      "category": "biryani",
+      "aliases": [
+        "mutton biryani",
+        "lamb biryani",
+        "gosht biryani",
+        "hyderabadi goat biryani"
+      ],
+      "unit": "serving",
+      "thumbnail": "🍛",
+      "cheapest_store": "Paradise Biryani - Redmond",
+      "cheapest_price": 14.99,
+      "savings": 5.01,
+      "prices": [
+        {
+          "store_id": "fabc1704-0046-4f12-be3c-24845932636e",
+          "raw_name": "Goat Dum Biryani",
+          "price": 14.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Mutton Biryani",
+          "price": 15.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "71ba6333-9111-42f6-9758-69c2b7442464",
+          "raw_name": "Goat Dum Biryani",
+          "price": 17.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "b6fd66f3-4749-4ca4-b07d-8baa718fbb73",
+          "raw_name": "Goat Dum Biryani (Weekends)",
+          "price": 17.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "35b4b016-8bc5-49f0-80cf-0acae73a2813",
+          "raw_name": "Hyderabadi Goat Biryani",
+          "price": 17.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "c671918d-8f50-455c-9e02-50f06b2ba767",
+          "raw_name": "Lamb Biryani",
+          "price": 18.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "4617d581-67f6-499b-a902-57158882ad5a",
+          "raw_name": "Hyderabadi Goat Biryani",
+          "price": 19.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Goat Dum Biryani",
+          "price": 20.0,
+          "unit": "serving"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Goat Dum Biryani",
+          "price": 20.0,
+          "unit": "serving"
+        }
+      ]
+    },
+    {
+      "name": "vegetable biryani",
+      "category": "biryani",
+      "aliases": [
+        "veg biryani",
+        "veggie biryani",
+        "sabzi biryani",
+        "mixed vegetable biryani"
+      ],
+      "unit": "serving",
+      "thumbnail": "🍛",
+      "cheapest_store": "Paradise Biryani - Redmond",
+      "cheapest_price": 10.99,
+      "savings": 8.8,
+      "prices": [
+        {
+          "store_id": "fabc1704-0046-4f12-be3c-24845932636e",
+          "raw_name": "Veg Biryani",
+          "price": 10.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Vegetable Biryani",
+          "price": 10.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Veggie Biryani",
+          "price": 11.49,
+          "unit": "serving"
+        },
+        {
+          "store_id": "71ba6333-9111-42f6-9758-69c2b7442464",
+          "raw_name": "Veg Dum Biryani",
+          "price": 12.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "c671918d-8f50-455c-9e02-50f06b2ba767",
+          "raw_name": "Veg Biryani",
+          "price": 13.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "b6fd66f3-4749-4ca4-b07d-8baa718fbb73",
+          "raw_name": "Veg Dum Biryani",
+          "price": 14.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Veg Dum Biryani",
+          "price": 16.0,
+          "unit": "serving"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Veg Dum Biryani",
+          "price": 16.0,
+          "unit": "serving"
+        },
+        {
+          "store_id": "35b4b016-8bc5-49f0-80cf-0acae73a2813",
+          "raw_name": "Veg Dum Biryani",
+          "price": 16.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "8fc26362-8229-48ea-9e3d-bf301aa38d0d",
+          "raw_name": "Paneer Biryani",
+          "price": 19.79,
+          "unit": "serving"
+        }
+      ]
+    },
+    {
+      "name": "garlic naan",
+      "category": "bread_naan",
+      "aliases": [
+        "lehsun naan",
+        "garlic bread naan"
+      ],
+      "unit": "piece",
+      "thumbnail": "🥪",
+      "cheapest_store": "Swagath Indian Grocery - Bellevue",
+      "cheapest_price": 2.99,
+      "savings": 1.0,
+      "prices": [
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Garlic Naan",
+          "price": 2.99,
+          "unit": "piece"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Lehsun Naan",
+          "price": 2.99,
+          "unit": "piece"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Lehsun Naan",
+          "price": 2.99,
+          "unit": "piece"
+        },
+        {
+          "store_id": "fabc1704-0046-4f12-be3c-24845932636e",
+          "raw_name": "Garlic Naan",
+          "price": 3.49,
+          "unit": "piece"
+        },
+        {
+          "store_id": "c671918d-8f50-455c-9e02-50f06b2ba767",
+          "raw_name": "Garlic Naan",
+          "price": 3.99,
+          "unit": "piece"
+        }
+      ]
+    },
+    {
+      "name": "naan",
+      "category": "bread_naan",
+      "aliases": [
+        "plain naan",
+        "tandoori naan",
+        "naan bread"
+      ],
+      "unit": "piece",
+      "thumbnail": "🥪",
+      "cheapest_store": "Swagath Indian Grocery - Bellevue",
+      "cheapest_price": 2.49,
+      "savings": 1.0,
+      "prices": [
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Naan",
+          "price": 2.49,
+          "unit": "piece"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Plain Naan",
+          "price": 2.49,
+          "unit": "piece"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Plain Naan",
+          "price": 2.49,
+          "unit": "piece"
+        },
+        {
+          "store_id": "fabc1704-0046-4f12-be3c-24845932636e",
+          "raw_name": "Tandoori Naan",
+          "price": 2.99,
+          "unit": "piece"
+        },
+        {
+          "store_id": "c671918d-8f50-455c-9e02-50f06b2ba767",
+          "raw_name": "Plain Naan",
+          "price": 3.49,
+          "unit": "piece"
+        }
+      ]
+    },
+    {
+      "name": "aloo tikki",
+      "category": "chaat_appetizers",
+      "aliases": [
+        "aloo tikki chaat",
+        "tikki",
+        "potato cutlet chaat",
+        "ragda pattice"
+      ],
+      "unit": "plate",
+      "thumbnail": "🥔",
+      "cheapest_store": "Chaat House - Redmond",
+      "cheapest_price": 5.49,
+      "savings": 2.0,
+      "prices": [
+        {
+          "store_id": "2d4fcad0-1ae1-4479-bfae-2fef897a4188",
+          "raw_name": "Aloo Tikki Chaat",
+          "price": 5.49,
+          "unit": "plate"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Aloo Tikki Chaat",
+          "price": 6.49,
+          "unit": "plate"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Aloo Tikki (2 pcs)",
+          "price": 6.99,
+          "unit": "plate"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Aloo Tikki (2 pcs)",
+          "price": 6.99,
+          "unit": "plate"
+        },
+        {
+          "store_id": "c671918d-8f50-455c-9e02-50f06b2ba767",
+          "raw_name": "Ragda Pattice",
+          "price": 7.49,
+          "unit": "plate"
+        }
+      ]
+    },
+    {
+      "name": "bhel puri",
+      "category": "chaat_appetizers",
+      "aliases": [
+        "bhelpuri",
+        "bhel",
+        "mumbai bhel",
+        "jhal muri"
+      ],
+      "unit": "plate",
+      "thumbnail": "🍿",
+      "cheapest_store": "Chaat House - Redmond",
+      "cheapest_price": 5.99,
+      "savings": 2.0,
+      "prices": [
+        {
+          "store_id": "2d4fcad0-1ae1-4479-bfae-2fef897a4188",
+          "raw_name": "Bhel Puri",
+          "price": 5.99,
+          "unit": "plate"
+        },
+        {
+          "store_id": "adcacdbd-35ad-437d-9a14-85e387251923",
+          "raw_name": "Bhel Puri",
+          "price": 5.99,
+          "unit": "plate"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Bhel Puri",
+          "price": 6.99,
+          "unit": "plate"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Mumbai Bhel Puri",
+          "price": 7.49,
+          "unit": "plate"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Mumbai Bhel Puri",
+          "price": 7.49,
+          "unit": "plate"
+        },
+        {
+          "store_id": "c671918d-8f50-455c-9e02-50f06b2ba767",
+          "raw_name": "Bhel Puri",
+          "price": 7.99,
+          "unit": "plate"
+        }
+      ]
+    },
+    {
+      "name": "chicken 65",
+      "category": "chaat_appetizers",
+      "aliases": [
+        "chicken65",
+        "chicken sixtyfive",
+        "fried chicken indian"
+      ],
+      "unit": "serving",
+      "thumbnail": "🍗",
+      "cheapest_store": "Mayuri Foods - Redmond Town Center",
+      "cheapest_price": 10.99,
+      "savings": 3.0,
+      "prices": [
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Chicken 65",
+          "price": 10.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Chicken 65",
+          "price": 10.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Chicken 65",
+          "price": 11.49,
+          "unit": "serving"
+        },
+        {
+          "store_id": "fabc1704-0046-4f12-be3c-24845932636e",
+          "raw_name": "Chicken 65",
+          "price": 11.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "b6fd66f3-4749-4ca4-b07d-8baa718fbb73",
+          "raw_name": "Chicken 65",
+          "price": 11.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "4617d581-67f6-499b-a902-57158882ad5a",
+          "raw_name": "Chicken 65",
+          "price": 12.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "9ac7ec2c-6b69-4796-b924-f9e011354cc6",
+          "raw_name": "Chicken 65 Chettinad",
+          "price": 12.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "c671918d-8f50-455c-9e02-50f06b2ba767",
+          "raw_name": "Chicken 65",
+          "price": 13.99,
+          "unit": "serving"
+        }
+      ]
+    },
+    {
+      "name": "chicken tikka",
+      "category": "chaat_appetizers",
+      "aliases": [
+        "malai tikka",
+        "chicken malai tikka",
+        "grilled chicken tikka"
+      ],
+      "unit": "serving",
+      "thumbnail": "🍗",
+      "cheapest_store": "Shalimar Grocery - Redmond",
+      "cheapest_price": 11.99,
+      "savings": 3.0,
+      "prices": [
+        {
+          "store_id": "9e6b20f7-bb58-4232-b2b2-c98f970c15ed",
+          "raw_name": "Chicken Tikka",
+          "price": 11.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Chicken Tikka",
+          "price": 12.49,
+          "unit": "serving"
+        },
+        {
+          "store_id": "fabc1704-0046-4f12-be3c-24845932636e",
+          "raw_name": "Chicken Tikka",
+          "price": 12.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "b6fd66f3-4749-4ca4-b07d-8baa718fbb73",
+          "raw_name": "Chicken Tikka",
+          "price": 12.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "c671918d-8f50-455c-9e02-50f06b2ba767",
+          "raw_name": "Chicken Malai Tikka",
+          "price": 14.99,
+          "unit": "serving"
+        }
+      ]
+    },
+    {
+      "name": "dahi puri",
+      "category": "chaat_appetizers",
+      "aliases": [
+        "dahi batata puri",
+        "yogurt puri",
+        "sweet puri chaat"
+      ],
+      "unit": "plate",
+      "thumbnail": "🥟",
+      "cheapest_store": "Chaat House - Redmond",
+      "cheapest_price": 6.49,
+      "savings": 2.0,
+      "prices": [
+        {
+          "store_id": "2d4fcad0-1ae1-4479-bfae-2fef897a4188",
+          "raw_name": "Dahi Puri",
+          "price": 6.49,
+          "unit": "plate"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Dahi Puri",
+          "price": 7.49,
+          "unit": "plate"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Dahi Batata Puri",
+          "price": 7.99,
+          "unit": "plate"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Dahi Batata Puri",
+          "price": 7.99,
+          "unit": "plate"
+        },
+        {
+          "store_id": "c671918d-8f50-455c-9e02-50f06b2ba767",
+          "raw_name": "Dahi Puri",
+          "price": 8.49,
+          "unit": "plate"
+        }
+      ]
+    },
+    {
+      "name": "gobi manchurian",
+      "category": "chaat_appetizers",
+      "aliases": [
+        "cauliflower manchurian",
+        "gobi 65",
+        "indo chinese cauliflower"
+      ],
+      "unit": "serving",
+      "thumbnail": "🥦",
+      "cheapest_store": "Chaat House - Redmond",
+      "cheapest_price": 8.99,
+      "savings": 4.0,
+      "prices": [
+        {
+          "store_id": "2d4fcad0-1ae1-4479-bfae-2fef897a4188",
+          "raw_name": "Gobi Manchurian",
+          "price": 8.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "adcacdbd-35ad-437d-9a14-85e387251923",
+          "raw_name": "Gobi Manchurian",
+          "price": 9.49,
+          "unit": "serving"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Gobi Manchurian",
+          "price": 9.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Gobi Manchurian",
+          "price": 9.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Gobi Manchurian",
+          "price": 10.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "c671918d-8f50-455c-9e02-50f06b2ba767",
+          "raw_name": "Gobi Manchurian",
+          "price": 12.99,
+          "unit": "serving"
+        }
+      ]
+    },
+    {
+      "name": "paneer tikka",
+      "category": "chaat_appetizers",
+      "aliases": [
+        "paneer 65",
+        "grilled paneer",
+        "tandoori paneer"
+      ],
+      "unit": "serving",
+      "thumbnail": "🧀",
+      "cheapest_store": "Mayuri Foods - Redmond Town Center",
+      "cheapest_price": 10.99,
+      "savings": 3.0,
+      "prices": [
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Paneer Tikka",
+          "price": 10.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Paneer Tikka",
+          "price": 10.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "fabc1704-0046-4f12-be3c-24845932636e",
+          "raw_name": "Paneer Tikka",
+          "price": 11.49,
+          "unit": "serving"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Paneer Tikka",
+          "price": 11.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "9ac7ec2c-6b69-4796-b924-f9e011354cc6",
+          "raw_name": "Paneer 65",
+          "price": 12.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "c671918d-8f50-455c-9e02-50f06b2ba767",
+          "raw_name": "Paneer Tikka",
+          "price": 13.99,
+          "unit": "serving"
+        }
+      ]
+    },
+    {
+      "name": "pani puri",
+      "category": "chaat_appetizers",
+      "aliases": [
+        "gol gappa",
+        "golgappa",
+        "puchka",
+        "pani poori",
+        "pani puri plate",
+        "gupchup"
+      ],
+      "unit": "plate",
+      "thumbnail": "🥟",
+      "cheapest_store": "Dosa House - Bellevue",
+      "cheapest_price": 6.49,
+      "savings": 2.0,
+      "prices": [
+        {
+          "store_id": "adcacdbd-35ad-437d-9a14-85e387251923",
+          "raw_name": "Pani Puri",
+          "price": 6.49,
+          "unit": "plate"
+        },
+        {
+          "store_id": "2d4fcad0-1ae1-4479-bfae-2fef897a4188",
+          "raw_name": "Pani Puri (6 pcs)",
+          "price": 6.99,
+          "unit": "plate"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Pani Puri (6 pcs)",
+          "price": 7.49,
+          "unit": "plate"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Gol Gappa Plate",
+          "price": 7.99,
+          "unit": "plate"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Gol Gappa Plate",
+          "price": 7.99,
+          "unit": "plate"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Pani Puri",
+          "price": 7.99,
+          "unit": "plate"
+        },
+        {
+          "store_id": "c671918d-8f50-455c-9e02-50f06b2ba767",
+          "raw_name": "Pani Puri",
+          "price": 8.49,
+          "unit": "plate"
+        }
+      ]
+    },
+    {
+      "name": "papdi chaat",
+      "category": "chaat_appetizers",
+      "aliases": [
+        "papri chaat",
+        "delhi chaat",
+        "chaat papdi"
+      ],
+      "unit": "plate",
+      "thumbnail": "🥟",
+      "cheapest_store": "Chaat House - Redmond",
+      "cheapest_price": 5.99,
+      "savings": 2.0,
+      "prices": [
+        {
+          "store_id": "2d4fcad0-1ae1-4479-bfae-2fef897a4188",
+          "raw_name": "Papdi Chaat",
+          "price": 5.99,
+          "unit": "plate"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Papri Chaat",
+          "price": 6.99,
+          "unit": "plate"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Delhi Papdi Chaat",
+          "price": 7.49,
+          "unit": "plate"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Delhi Papdi Chaat",
+          "price": 7.49,
+          "unit": "plate"
+        },
+        {
+          "store_id": "c671918d-8f50-455c-9e02-50f06b2ba767",
+          "raw_name": "Papdi Chaat",
+          "price": 7.99,
+          "unit": "plate"
+        }
+      ]
+    },
+    {
+      "name": "samosa",
+      "category": "chaat_appetizers",
+      "aliases": [
+        "samosa plate",
+        "veggie samosa",
+        "aloo samosa",
+        "samosa chaat"
+      ],
+      "unit": "piece",
+      "thumbnail": "🥟",
+      "cheapest_store": "Chaat House - Redmond",
+      "cheapest_price": 1.49,
+      "savings": 1.5,
+      "prices": [
+        {
+          "store_id": "2d4fcad0-1ae1-4479-bfae-2fef897a4188",
+          "raw_name": "Samosa",
+          "price": 1.49,
+          "unit": "piece"
+        },
+        {
+          "store_id": "8a1b8d40-c805-4afc-95c3-804e230b14b0",
+          "raw_name": "Samosa (frozen, 1pc)",
+          "price": 1.79,
+          "unit": "piece"
+        },
+        {
+          "store_id": "c902a532-146b-4c20-a03b-06fc9bef57c4",
+          "raw_name": "Samosa (frozen, 1pc)",
+          "price": 1.79,
+          "unit": "piece"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Aloo Samosa",
+          "price": 1.99,
+          "unit": "piece"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Aloo Samosa",
+          "price": 1.99,
+          "unit": "piece"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Veggie Samosa",
+          "price": 2.29,
+          "unit": "piece"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Samosa (1 pc)",
+          "price": 2.49,
+          "unit": "piece"
+        },
+        {
+          "store_id": "c671918d-8f50-455c-9e02-50f06b2ba767",
+          "raw_name": "Punjabi Samosa",
+          "price": 2.99,
+          "unit": "piece"
+        }
+      ]
+    },
+    {
+      "name": "seekh kebab",
+      "category": "chaat_appetizers",
+      "aliases": [
+        "seekh kabab",
+        "minced kebab",
+        "lamb seekh",
+        "chicken seekh"
+      ],
+      "unit": "serving",
+      "thumbnail": "🍖",
+      "cheapest_store": "Shalimar Grocery - Redmond",
+      "cheapest_price": 11.99,
+      "savings": 3.0,
+      "prices": [
+        {
+          "store_id": "9e6b20f7-bb58-4232-b2b2-c98f970c15ed",
+          "raw_name": "Seekh Kebab",
+          "price": 11.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Chicken Seekh Kebab",
+          "price": 12.49,
+          "unit": "serving"
+        },
+        {
+          "store_id": "fabc1704-0046-4f12-be3c-24845932636e",
+          "raw_name": "Lamb Seekh Kebab",
+          "price": 12.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "c671918d-8f50-455c-9e02-50f06b2ba767",
+          "raw_name": "Seekh Kebab (4 pcs)",
+          "price": 14.99,
+          "unit": "serving"
+        }
+      ]
+    },
+    {
+      "name": "tandoori chicken",
+      "category": "chaat_appetizers",
+      "aliases": [
+        "tandoori murgh",
+        "clay oven chicken",
+        "tandoori half"
+      ],
+      "unit": "serving",
+      "thumbnail": "🍗",
+      "cheapest_store": "Mayuri Foods - Redmond Town Center",
+      "cheapest_price": 11.99,
+      "savings": 4.0,
+      "prices": [
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Tandoori Chicken (half)",
+          "price": 11.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Tandoori Chicken (half)",
+          "price": 11.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Tandoori Chicken",
+          "price": 12.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "b6fd66f3-4749-4ca4-b07d-8baa718fbb73",
+          "raw_name": "Tandoori Chicken",
+          "price": 12.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "fabc1704-0046-4f12-be3c-24845932636e",
+          "raw_name": "Tandoori Chicken",
+          "price": 13.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "9ac7ec2c-6b69-4796-b924-f9e011354cc6",
+          "raw_name": "Tandoori Chicken",
+          "price": 14.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "c671918d-8f50-455c-9e02-50f06b2ba767",
+          "raw_name": "Tandoori Chicken (half)",
+          "price": 15.99,
+          "unit": "serving"
+        }
+      ]
+    },
+    {
+      "name": "ghee",
+      "category": "cooking_oil",
+      "aliases": [
+        "clarified butter",
+        "desi ghee",
+        "neyyi",
+        "nei",
+        "pure ghee"
+      ],
+      "unit": "oz",
+      "thumbnail": "🧈",
+      "cheapest_store": "India Metro Hypermarket - Bellevue",
+      "cheapest_price": 8.49,
+      "savings": 3.0,
+      "prices": [
+        {
+          "store_id": "41d5a237-230c-4f19-a474-0fa965c6814a",
+          "raw_name": "Ghee Pure 16oz",
+          "price": 8.49,
+          "unit": "16oz"
+        },
+        {
+          "store_id": "8a1b8d40-c805-4afc-95c3-804e230b14b0",
+          "raw_name": "Nanak Ghee 16oz",
+          "price": 8.99,
+          "unit": "16oz"
+        },
+        {
+          "store_id": "c902a532-146b-4c20-a03b-06fc9bef57c4",
+          "raw_name": "Nanak Ghee 16oz",
+          "price": 8.99,
+          "unit": "16oz"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Desi Ghee 16oz",
+          "price": 9.49,
+          "unit": "16oz"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Amul Ghee 16oz",
+          "price": 9.99,
+          "unit": "16oz"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Amul Ghee 16oz",
+          "price": 9.99,
+          "unit": "16oz"
+        },
+        {
+          "store_id": "fec297a6-f6fe-4e44-a351-1ae925c2c856",
+          "raw_name": "Pure Ghee 16oz",
+          "price": 10.49,
+          "unit": "16oz"
+        },
+        {
+          "store_id": "d8aaaf0f-9f46-41a8-9181-aae1a904d16f",
+          "raw_name": "Pure Ghee 16oz",
+          "price": 10.49,
+          "unit": "16oz"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Organic Ghee 16oz",
+          "price": 11.49,
+          "unit": "16oz"
+        }
+      ]
+    },
+    {
+      "name": "butter chicken",
+      "category": "curries",
+      "aliases": [
+        "murgh makhani",
+        "makhani chicken",
+        "chicken makhani",
+        "creamy butter chicken"
+      ],
+      "unit": "serving",
+      "thumbnail": "🍗",
+      "cheapest_store": "Mayuri Foods - Redmond Town Center",
+      "cheapest_price": 12.99,
+      "savings": 4.0,
+      "prices": [
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Murgh Makhani",
+          "price": 12.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Murgh Makhani",
+          "price": 12.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Butter Chicken",
+          "price": 13.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "b6fd66f3-4749-4ca4-b07d-8baa718fbb73",
+          "raw_name": "Butter Chicken",
+          "price": 13.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Butter Chicken",
+          "price": 14.49,
+          "unit": "serving"
+        },
+        {
+          "store_id": "fabc1704-0046-4f12-be3c-24845932636e",
+          "raw_name": "Butter Chicken",
+          "price": 14.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "9ac7ec2c-6b69-4796-b924-f9e011354cc6",
+          "raw_name": "Butter Chicken",
+          "price": 15.49,
+          "unit": "serving"
+        },
+        {
+          "store_id": "4617d581-67f6-499b-a902-57158882ad5a",
+          "raw_name": "Butter Chicken",
+          "price": 15.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "c671918d-8f50-455c-9e02-50f06b2ba767",
+          "raw_name": "Butter Chicken",
+          "price": 16.99,
+          "unit": "serving"
+        }
+      ]
+    },
+    {
+      "name": "chicken tikka masala",
+      "category": "curries",
+      "aliases": [
+        "tikka masala",
+        "ctm",
+        "chicken tikka"
+      ],
+      "unit": "serving",
+      "thumbnail": "🍗",
+      "cheapest_store": "Mayuri Foods - Redmond Town Center",
+      "cheapest_price": 13.49,
+      "savings": 3.5,
+      "prices": [
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Chicken Tikka Masala",
+          "price": 13.49,
+          "unit": "serving"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Chicken Tikka Masala",
+          "price": 13.49,
+          "unit": "serving"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Tikka Masala",
+          "price": 14.49,
+          "unit": "serving"
+        },
+        {
+          "store_id": "b6fd66f3-4749-4ca4-b07d-8baa718fbb73",
+          "raw_name": "Chicken Tikka Masala",
+          "price": 14.49,
+          "unit": "serving"
+        },
+        {
+          "store_id": "fabc1704-0046-4f12-be3c-24845932636e",
+          "raw_name": "Chicken Tikka Masala",
+          "price": 14.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "9ac7ec2c-6b69-4796-b924-f9e011354cc6",
+          "raw_name": "Chicken Chettinad",
+          "price": 15.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "c671918d-8f50-455c-9e02-50f06b2ba767",
+          "raw_name": "Chicken Tikka Masala",
+          "price": 16.99,
+          "unit": "serving"
+        }
+      ]
+    },
+    {
+      "name": "chicken tikka pizza",
+      "category": "curries",
+      "aliases": [
+        "indian pizza chicken",
+        "tandoori chicken pizza",
+        "tikka pizza"
+      ],
+      "unit": "pie",
+      "thumbnail": "🍕",
+      "cheapest_store": "Swagath Indian Grocery - Bellevue",
+      "cheapest_price": 13.99,
+      "savings": 2.0,
+      "prices": [
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Tandoori Chicken Pizza",
+          "price": 13.99,
+          "unit": "pie"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Tikka Chicken Pizza",
+          "price": 14.49,
+          "unit": "pie"
+        },
+        {
+          "store_id": "35b4b016-8bc5-49f0-80cf-0acae73a2813",
+          "raw_name": "Chicken Tikka Pizza",
+          "price": 15.99,
+          "unit": "pie"
+        }
+      ]
+    },
+    {
+      "name": "chole",
+      "category": "curries",
+      "aliases": [
+        "chana masala",
+        "chole masala",
+        "chickpea curry",
+        "chhole",
+        "punjabi chole"
+      ],
+      "unit": "serving",
+      "thumbnail": "🍲",
+      "cheapest_store": "Chaat House - Redmond",
+      "cheapest_price": 9.99,
+      "savings": 3.5,
+      "prices": [
+        {
+          "store_id": "2d4fcad0-1ae1-4479-bfae-2fef897a4188",
+          "raw_name": "Chole Plate",
+          "price": 9.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Punjabi Chole",
+          "price": 10.49,
+          "unit": "serving"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Punjabi Chole",
+          "price": 10.49,
+          "unit": "serving"
+        },
+        {
+          "store_id": "b6fd66f3-4749-4ca4-b07d-8baa718fbb73",
+          "raw_name": "Chole",
+          "price": 10.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Chickpea Curry",
+          "price": 11.49,
+          "unit": "serving"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Chana Masala",
+          "price": 11.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "c671918d-8f50-455c-9e02-50f06b2ba767",
+          "raw_name": "Chole",
+          "price": 13.49,
+          "unit": "serving"
+        }
+      ]
+    },
+    {
+      "name": "dal makhani",
+      "category": "curries",
+      "aliases": [
+        "black dal",
+        "maa ki dal",
+        "dal makhni",
+        "creamy black lentil"
+      ],
+      "unit": "serving",
+      "thumbnail": "🍲",
+      "cheapest_store": "Mayuri Foods - Redmond Town Center",
+      "cheapest_price": 10.99,
+      "savings": 3.0,
+      "prices": [
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Dal Makhani",
+          "price": 10.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Dal Makhani",
+          "price": 10.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Black Dal",
+          "price": 11.49,
+          "unit": "serving"
+        },
+        {
+          "store_id": "b6fd66f3-4749-4ca4-b07d-8baa718fbb73",
+          "raw_name": "Dal Makhani",
+          "price": 11.49,
+          "unit": "serving"
+        },
+        {
+          "store_id": "fabc1704-0046-4f12-be3c-24845932636e",
+          "raw_name": "Dal Makhani",
+          "price": 11.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Dal Makhni",
+          "price": 11.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "4617d581-67f6-499b-a902-57158882ad5a",
+          "raw_name": "Black Dal",
+          "price": 12.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "c671918d-8f50-455c-9e02-50f06b2ba767",
+          "raw_name": "Dal Makhani",
+          "price": 13.99,
+          "unit": "serving"
+        }
+      ]
+    },
+    {
+      "name": "keema pizza",
+      "category": "curries",
+      "aliases": [
+        "minced meat pizza",
+        "lamb keema pizza",
+        "indian keema pizza"
+      ],
+      "unit": "pie",
+      "thumbnail": "🍕",
+      "cheapest_store": "Swagath Indian Grocery - Bellevue",
+      "cheapest_price": 14.99,
+      "savings": 2.0,
+      "prices": [
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Lamb Keema Pizza",
+          "price": 14.99,
+          "unit": "pie"
+        },
+        {
+          "store_id": "35b4b016-8bc5-49f0-80cf-0acae73a2813",
+          "raw_name": "Keema Pizza",
+          "price": 16.99,
+          "unit": "pie"
+        }
+      ]
+    },
+    {
+      "name": "lamb curry",
+      "category": "curries",
+      "aliases": [
+        "gosht curry",
+        "mutton curry",
+        "lamb rogan josh",
+        "rogan josh"
+      ],
+      "unit": "serving",
+      "thumbnail": "🍖",
+      "cheapest_store": "Mayuri Foods - Redmond Town Center",
+      "cheapest_price": 14.99,
+      "savings": 4.0,
+      "prices": [
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Mutton Curry",
+          "price": 14.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Mutton Curry",
+          "price": 14.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Lamb Curry",
+          "price": 15.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "fabc1704-0046-4f12-be3c-24845932636e",
+          "raw_name": "Gosht Curry",
+          "price": 16.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "9ac7ec2c-6b69-4796-b924-f9e011354cc6",
+          "raw_name": "Chettinad Lamb",
+          "price": 16.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "4617d581-67f6-499b-a902-57158882ad5a",
+          "raw_name": "Gosht Curry",
+          "price": 17.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "c671918d-8f50-455c-9e02-50f06b2ba767",
+          "raw_name": "Lamb Rogan Josh",
+          "price": 18.99,
+          "unit": "serving"
+        }
+      ]
+    },
+    {
+      "name": "palak paneer",
+      "category": "curries",
+      "aliases": [
+        "saag paneer",
+        "spinach paneer",
+        "palak panir"
+      ],
+      "unit": "serving",
+      "thumbnail": "🥬",
+      "cheapest_store": "Mayuri Foods - Redmond Town Center",
+      "cheapest_price": 11.99,
+      "savings": 3.0,
+      "prices": [
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Palak Paneer",
+          "price": 11.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Palak Paneer",
+          "price": 11.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Saag Paneer",
+          "price": 12.49,
+          "unit": "serving"
+        },
+        {
+          "store_id": "b6fd66f3-4749-4ca4-b07d-8baa718fbb73",
+          "raw_name": "Palak Paneer",
+          "price": 12.49,
+          "unit": "serving"
+        },
+        {
+          "store_id": "fabc1704-0046-4f12-be3c-24845932636e",
+          "raw_name": "Palak Paneer",
+          "price": 12.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Spinach Paneer",
+          "price": 12.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "9ac7ec2c-6b69-4796-b924-f9e011354cc6",
+          "raw_name": "Palak Paneer",
+          "price": 13.49,
+          "unit": "serving"
+        },
+        {
+          "store_id": "c671918d-8f50-455c-9e02-50f06b2ba767",
+          "raw_name": "Palak Paneer",
+          "price": 14.99,
+          "unit": "serving"
+        }
+      ]
+    },
+    {
+      "name": "paneer tikka masala",
+      "category": "curries",
+      "aliases": [
+        "paneer masala",
+        "paneer tikka",
+        "paneer curry"
+      ],
+      "unit": "serving",
+      "thumbnail": "🧀",
+      "cheapest_store": "Mayuri Foods - Redmond Town Center",
+      "cheapest_price": 11.49,
+      "savings": 3.5,
+      "prices": [
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Paneer Tikka Masala",
+          "price": 11.49,
+          "unit": "serving"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Paneer Tikka Masala",
+          "price": 11.49,
+          "unit": "serving"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Paneer Masala",
+          "price": 12.49,
+          "unit": "serving"
+        },
+        {
+          "store_id": "b6fd66f3-4749-4ca4-b07d-8baa718fbb73",
+          "raw_name": "Paneer Tikka",
+          "price": 12.49,
+          "unit": "serving"
+        },
+        {
+          "store_id": "fabc1704-0046-4f12-be3c-24845932636e",
+          "raw_name": "Paneer Tikka Masala",
+          "price": 12.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "9ac7ec2c-6b69-4796-b924-f9e011354cc6",
+          "raw_name": "Paneer Chettinad",
+          "price": 13.99,
+          "unit": "serving"
+        },
+        {
+          "store_id": "c671918d-8f50-455c-9e02-50f06b2ba767",
+          "raw_name": "Paneer Tikka Masala",
+          "price": 14.99,
+          "unit": "serving"
+        }
+      ]
+    },
+    {
+      "name": "paneer tikka pizza",
+      "category": "curries",
+      "aliases": [
+        "indian pizza paneer",
+        "tandoori paneer pizza",
+        "paneer pizza"
+      ],
+      "unit": "pie",
+      "thumbnail": "🍕",
+      "cheapest_store": "Swagath Indian Grocery - Bellevue",
+      "cheapest_price": 12.99,
+      "savings": 2.0,
+      "prices": [
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Paneer Pizza",
+          "price": 12.99,
+          "unit": "pie"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Indian Paneer Pizza",
+          "price": 13.49,
+          "unit": "pie"
+        },
+        {
+          "store_id": "35b4b016-8bc5-49f0-80cf-0acae73a2813",
+          "raw_name": "Paneer Tikka Pizza",
+          "price": 14.99,
+          "unit": "pie"
+        }
+      ]
+    },
+    {
+      "name": "paneer",
+      "category": "dairy",
+      "aliases": [
+        "cottage cheese indian",
+        "fresh paneer",
+        "panir",
+        "tofu paneer"
+      ],
+      "unit": "oz",
+      "thumbnail": "🧀",
+      "cheapest_store": "India Metro Hypermarket - Bellevue",
+      "cheapest_price": 3.99,
+      "savings": 2.0,
+      "prices": [
+        {
+          "store_id": "41d5a237-230c-4f19-a474-0fa965c6814a",
+          "raw_name": "Paneer 12oz",
+          "price": 3.99,
+          "unit": "12oz"
+        },
+        {
+          "store_id": "8a1b8d40-c805-4afc-95c3-804e230b14b0",
+          "raw_name": "Nanak Paneer 12oz",
+          "price": 4.49,
+          "unit": "12oz"
+        },
+        {
+          "store_id": "c902a532-146b-4c20-a03b-06fc9bef57c4",
+          "raw_name": "Nanak Paneer 12oz",
+          "price": 4.49,
+          "unit": "12oz"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Fresh Paneer 12oz",
+          "price": 4.79,
+          "unit": "12oz"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Fresh Paneer 12oz",
+          "price": 4.99,
+          "unit": "12oz"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Fresh Paneer 12oz",
+          "price": 4.99,
+          "unit": "12oz"
+        },
+        {
+          "store_id": "fec297a6-f6fe-4e44-a351-1ae925c2c856",
+          "raw_name": "Paneer Fresh 12oz",
+          "price": 5.29,
+          "unit": "12oz"
+        },
+        {
+          "store_id": "d8aaaf0f-9f46-41a8-9181-aae1a904d16f",
+          "raw_name": "Paneer Fresh 12oz",
+          "price": 5.29,
+          "unit": "12oz"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Artisan Paneer 12oz",
+          "price": 5.99,
+          "unit": "12oz"
+        }
+      ]
+    },
+    {
+      "name": "yogurt",
+      "category": "dairy",
+      "aliases": [
+        "dahi",
+        "curd",
+        "indian yogurt",
+        "plain yogurt"
+      ],
+      "unit": "oz",
+      "thumbnail": "🥛",
+      "cheapest_store": "India Metro Hypermarket - Bellevue",
+      "cheapest_price": 3.29,
+      "savings": 1.5,
+      "prices": [
+        {
+          "store_id": "41d5a237-230c-4f19-a474-0fa965c6814a",
+          "raw_name": "Dahi 32oz",
+          "price": 3.29,
+          "unit": "32oz"
+        },
+        {
+          "store_id": "8a1b8d40-c805-4afc-95c3-804e230b14b0",
+          "raw_name": "Fresh Dahi 32oz",
+          "price": 3.49,
+          "unit": "32oz"
+        },
+        {
+          "store_id": "c902a532-146b-4c20-a03b-06fc9bef57c4",
+          "raw_name": "Fresh Dahi 32oz",
+          "price": 3.49,
+          "unit": "32oz"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Plain Yogurt 32oz",
+          "price": 3.79,
+          "unit": "32oz"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Dahi (Plain Yogurt) 32oz",
+          "price": 3.99,
+          "unit": "32oz"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Dahi (Plain Yogurt) 32oz",
+          "price": 3.99,
+          "unit": "32oz"
+        },
+        {
+          "store_id": "fec297a6-f6fe-4e44-a351-1ae925c2c856",
+          "raw_name": "Indian Yogurt 32oz",
+          "price": 4.29,
+          "unit": "32oz"
+        },
+        {
+          "store_id": "d8aaaf0f-9f46-41a8-9181-aae1a904d16f",
+          "raw_name": "Indian Yogurt 32oz",
+          "price": 4.29,
+          "unit": "32oz"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Fresh Yogurt 32oz",
+          "price": 4.79,
+          "unit": "32oz"
+        }
+      ]
+    },
+    {
+      "name": "ghee masala dosa",
+      "category": "dosa_south_indian",
+      "aliases": [
+        "ghee dosa",
+        "ghee karam dosa",
+        "ghee roast dosa"
+      ],
+      "unit": "plate",
+      "thumbnail": "🥞",
+      "cheapest_store": "Dosa House - Bellevue",
+      "cheapest_price": 10.99,
+      "savings": 2.01,
+      "prices": [
+        {
+          "store_id": "adcacdbd-35ad-437d-9a14-85e387251923",
+          "raw_name": "Ghee Masala Dosa",
+          "price": 10.99,
+          "unit": "plate"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Ghee Roast Dosa",
+          "price": 12.49,
+          "unit": "plate"
+        },
+        {
+          "store_id": "9ac7ec2c-6b69-4796-b924-f9e011354cc6",
+          "raw_name": "Ghee Roast Dosa",
+          "price": 12.49,
+          "unit": "plate"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Ghee Karam Dosa",
+          "price": 13.0,
+          "unit": "plate"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Ghee Karam Dosa",
+          "price": 13.0,
+          "unit": "plate"
+        }
+      ]
+    },
+    {
+      "name": "idli",
+      "category": "dosa_south_indian",
+      "aliases": [
+        "idly",
+        "steamed idli",
+        "idli sambar",
+        "mini idli"
+      ],
+      "unit": "plate",
+      "thumbnail": "🥟",
+      "cheapest_store": "Dosa House - Bellevue",
+      "cheapest_price": 6.49,
+      "savings": 2.5,
+      "prices": [
+        {
+          "store_id": "adcacdbd-35ad-437d-9a14-85e387251923",
+          "raw_name": "Idli Sambar",
+          "price": 6.49,
+          "unit": "plate"
+        },
+        {
+          "store_id": "2d4fcad0-1ae1-4479-bfae-2fef897a4188",
+          "raw_name": "Idli Plate",
+          "price": 6.49,
+          "unit": "plate"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Idli (3 pcs)",
+          "price": 7.49,
+          "unit": "plate"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Idli (3 pcs) w/ Sambar",
+          "price": 7.99,
+          "unit": "plate"
+        },
+        {
+          "store_id": "9ac7ec2c-6b69-4796-b924-f9e011354cc6",
+          "raw_name": "Idli Sambar",
+          "price": 7.99,
+          "unit": "plate"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Idli Sambar (3 pcs)",
+          "price": 8.0,
+          "unit": "plate"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Idli Sambar (3 pcs)",
+          "price": 8.0,
+          "unit": "plate"
+        },
+        {
+          "store_id": "c671918d-8f50-455c-9e02-50f06b2ba767",
+          "raw_name": "Steamed Idli (3 pcs)",
+          "price": 8.99,
+          "unit": "plate"
+        }
+      ]
+    },
+    {
+      "name": "masala dosa",
+      "category": "dosa_south_indian",
+      "aliases": [
+        "dosa",
+        "masale dose",
+        "dosa masala",
+        "potato dosa"
+      ],
+      "unit": "plate",
+      "thumbnail": "🥞",
+      "cheapest_store": "Dosa House - Bellevue",
+      "cheapest_price": 8.99,
+      "savings": 4.01,
+      "prices": [
+        {
+          "store_id": "adcacdbd-35ad-437d-9a14-85e387251923",
+          "raw_name": "Masala Dosa",
+          "price": 8.99,
+          "unit": "plate"
+        },
+        {
+          "store_id": "2d4fcad0-1ae1-4479-bfae-2fef897a4188",
+          "raw_name": "Masala Dosa",
+          "price": 9.49,
+          "unit": "plate"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Masala Dosa",
+          "price": 10.49,
+          "unit": "plate"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Masala Dosa",
+          "price": 10.99,
+          "unit": "plate"
+        },
+        {
+          "store_id": "9ac7ec2c-6b69-4796-b924-f9e011354cc6",
+          "raw_name": "Chettinad Masala Dosa",
+          "price": 11.49,
+          "unit": "plate"
+        },
+        {
+          "store_id": "c671918d-8f50-455c-9e02-50f06b2ba767",
+          "raw_name": "Masala Dosa",
+          "price": 11.99,
+          "unit": "plate"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Masala Dosa",
+          "price": 13.0,
+          "unit": "plate"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Masala Dosa",
+          "price": 13.0,
+          "unit": "plate"
+        }
+      ]
+    },
+    {
+      "name": "mysore masala dosa",
+      "category": "dosa_south_indian",
+      "aliases": [
+        "mysore dosa",
+        "mysore dose",
+        "spicy masala dosa"
+      ],
+      "unit": "plate",
+      "thumbnail": "🥞",
+      "cheapest_store": "Dosa House - Bellevue",
+      "cheapest_price": 9.49,
+      "savings": 4.51,
+      "prices": [
+        {
+          "store_id": "adcacdbd-35ad-437d-9a14-85e387251923",
+          "raw_name": "Mysore Masala Dosa",
+          "price": 9.49,
+          "unit": "plate"
+        },
+        {
+          "store_id": "9ac7ec2c-6b69-4796-b924-f9e011354cc6",
+          "raw_name": "Mysore Masala Dosa",
+          "price": 11.49,
+          "unit": "plate"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Mysore Dosa",
+          "price": 11.99,
+          "unit": "plate"
+        },
+        {
+          "store_id": "c671918d-8f50-455c-9e02-50f06b2ba767",
+          "raw_name": "Mysore Masala Dosa",
+          "price": 12.49,
+          "unit": "plate"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Mysore Masala Dosa",
+          "price": 14.0,
+          "unit": "plate"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Mysore Masala Dosa",
+          "price": 14.0,
+          "unit": "plate"
+        }
+      ]
+    },
+    {
+      "name": "plain dosa",
+      "category": "dosa_south_indian",
+      "aliases": [
+        "sada dosa",
+        "dosa plain",
+        "crispy dosa"
+      ],
+      "unit": "plate",
+      "thumbnail": "🥞",
+      "cheapest_store": "Chaat House - Redmond",
+      "cheapest_price": 7.49,
+      "savings": 3.51,
+      "prices": [
+        {
+          "store_id": "2d4fcad0-1ae1-4479-bfae-2fef897a4188",
+          "raw_name": "Plain Dosa",
+          "price": 7.49,
+          "unit": "plate"
+        },
+        {
+          "store_id": "adcacdbd-35ad-437d-9a14-85e387251923",
+          "raw_name": "Plain Dosa",
+          "price": 7.99,
+          "unit": "plate"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Crispy Dosa",
+          "price": 8.49,
+          "unit": "plate"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Plain Dosa",
+          "price": 8.99,
+          "unit": "plate"
+        },
+        {
+          "store_id": "9ac7ec2c-6b69-4796-b924-f9e011354cc6",
+          "raw_name": "Sada Dosa",
+          "price": 9.49,
+          "unit": "plate"
+        },
+        {
+          "store_id": "c671918d-8f50-455c-9e02-50f06b2ba767",
+          "raw_name": "Plain Dosa",
+          "price": 9.99,
+          "unit": "plate"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Plain Dosa",
+          "price": 11.0,
+          "unit": "plate"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Plain Dosa",
+          "price": 11.0,
+          "unit": "plate"
+        }
+      ]
+    },
+    {
+      "name": "rava dosa",
+      "category": "dosa_south_indian",
+      "aliases": [
+        "semolina dosa",
+        "rava dose",
+        "crispy rava dosa"
+      ],
+      "unit": "plate",
+      "thumbnail": "🥞",
+      "cheapest_store": "Dosa House - Bellevue",
+      "cheapest_price": 9.99,
+      "savings": 3.01,
+      "prices": [
+        {
+          "store_id": "adcacdbd-35ad-437d-9a14-85e387251923",
+          "raw_name": "Rava Plain Dosa",
+          "price": 9.99,
+          "unit": "plate"
+        },
+        {
+          "store_id": "9ac7ec2c-6b69-4796-b924-f9e011354cc6",
+          "raw_name": "Rava Masala Dosa",
+          "price": 10.49,
+          "unit": "plate"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Rava Masala Dosa",
+          "price": 10.99,
+          "unit": "plate"
+        },
+        {
+          "store_id": "c671918d-8f50-455c-9e02-50f06b2ba767",
+          "raw_name": "Rava Dosa",
+          "price": 11.49,
+          "unit": "plate"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Rava Dosa",
+          "price": 13.0,
+          "unit": "plate"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Rava Dosa",
+          "price": 13.0,
+          "unit": "plate"
+        }
+      ]
+    },
+    {
+      "name": "uttapam",
+      "category": "dosa_south_indian",
+      "aliases": [
+        "uthappam",
+        "onion uttapam",
+        "vegetable uttapam"
+      ],
+      "unit": "plate",
+      "thumbnail": "🥞",
+      "cheapest_store": "Dosa House - Bellevue",
+      "cheapest_price": 8.99,
+      "savings": 3.01,
+      "prices": [
+        {
+          "store_id": "adcacdbd-35ad-437d-9a14-85e387251923",
+          "raw_name": "Onion Uttapam",
+          "price": 8.99,
+          "unit": "plate"
+        },
+        {
+          "store_id": "9ac7ec2c-6b69-4796-b924-f9e011354cc6",
+          "raw_name": "Chettinad Uttapam",
+          "price": 9.99,
+          "unit": "plate"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Onion Uttapam",
+          "price": 10.49,
+          "unit": "plate"
+        },
+        {
+          "store_id": "c671918d-8f50-455c-9e02-50f06b2ba767",
+          "raw_name": "Uttapam",
+          "price": 10.99,
+          "unit": "plate"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Vegetable Uttapam",
+          "price": 12.0,
+          "unit": "plate"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Vegetable Uttapam",
+          "price": 12.0,
+          "unit": "plate"
+        }
+      ]
+    },
+    {
+      "name": "vada",
+      "category": "dosa_south_indian",
+      "aliases": [
+        "medu vada",
+        "vade",
+        "urad dal vada",
+        "sambar vada"
+      ],
+      "unit": "plate",
+      "thumbnail": "🍩",
+      "cheapest_store": "Chaat House - Redmond",
+      "cheapest_price": 5.99,
+      "savings": 3.01,
+      "prices": [
+        {
+          "store_id": "2d4fcad0-1ae1-4479-bfae-2fef897a4188",
+          "raw_name": "Vada Plate",
+          "price": 5.99,
+          "unit": "plate"
+        },
+        {
+          "store_id": "adcacdbd-35ad-437d-9a14-85e387251923",
+          "raw_name": "Vada Sambar",
+          "price": 6.99,
+          "unit": "plate"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Medu Vada (3 pcs)",
+          "price": 7.49,
+          "unit": "plate"
+        },
+        {
+          "store_id": "9ac7ec2c-6b69-4796-b924-f9e011354cc6",
+          "raw_name": "Medu Vada",
+          "price": 7.49,
+          "unit": "plate"
+        },
+        {
+          "store_id": "c671918d-8f50-455c-9e02-50f06b2ba767",
+          "raw_name": "Medu Vada (3 pcs)",
+          "price": 7.99,
+          "unit": "plate"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Vada Sambar",
+          "price": 9.0,
+          "unit": "plate"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Vada Sambar",
+          "price": 9.0,
+          "unit": "plate"
+        }
+      ]
+    },
+    {
+      "name": "wheat flour",
+      "category": "flour_atta",
+      "aliases": [
+        "atta",
+        "chapati flour",
+        "roti flour",
+        "whole wheat flour",
+        "gehu ka atta",
+        "goduma pindi"
+      ],
+      "unit": "lb",
+      "thumbnail": "🌾",
+      "cheapest_store": "India Metro Hypermarket - Bellevue",
+      "cheapest_price": 7.49,
+      "savings": 2.5,
+      "prices": [
+        {
+          "store_id": "41d5a237-230c-4f19-a474-0fa965c6814a",
+          "raw_name": "Chapati Flour 10lb",
+          "price": 7.49,
+          "unit": "10lb"
+        },
+        {
+          "store_id": "8a1b8d40-c805-4afc-95c3-804e230b14b0",
+          "raw_name": "Pillsbury Atta 10lb",
+          "price": 7.99,
+          "unit": "10lb"
+        },
+        {
+          "store_id": "c902a532-146b-4c20-a03b-06fc9bef57c4",
+          "raw_name": "Pillsbury Atta 10lb",
+          "price": 7.99,
+          "unit": "10lb"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Wheat Flour 10lb",
+          "price": 8.49,
+          "unit": "10lb"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Sujata Gold Atta 10lb",
+          "price": 8.99,
+          "unit": "10lb"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Sujata Gold Atta 10lb",
+          "price": 8.99,
+          "unit": "10lb"
+        },
+        {
+          "store_id": "fec297a6-f6fe-4e44-a351-1ae925c2c856",
+          "raw_name": "Aashirvaad Atta 10lb",
+          "price": 9.49,
+          "unit": "10lb"
+        },
+        {
+          "store_id": "d8aaaf0f-9f46-41a8-9181-aae1a904d16f",
+          "raw_name": "Aashirvaad Atta 10lb",
+          "price": 9.49,
+          "unit": "10lb"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Whole Wheat Atta 10lb",
+          "price": 9.99,
+          "unit": "10lb"
+        }
+      ]
+    },
+    {
+      "name": "chana dal",
+      "category": "lentils_dals",
+      "aliases": [
+        "bengal gram",
+        "split chickpeas",
+        "channa dal",
+        "senaga pappu",
+        "kadalai paruppu"
+      ],
+      "unit": "lb",
+      "thumbnail": "🫘",
+      "cheapest_store": "India Metro Hypermarket - Bellevue",
+      "cheapest_price": 2.49,
+      "savings": 1.0,
+      "prices": [
+        {
+          "store_id": "41d5a237-230c-4f19-a474-0fa965c6814a",
+          "raw_name": "Chana Dal 2lb",
+          "price": 2.49,
+          "unit": "2lb"
+        },
+        {
+          "store_id": "8a1b8d40-c805-4afc-95c3-804e230b14b0",
+          "raw_name": "Bengal Gram 2lb",
+          "price": 2.79,
+          "unit": "2lb"
+        },
+        {
+          "store_id": "c902a532-146b-4c20-a03b-06fc9bef57c4",
+          "raw_name": "Bengal Gram 2lb",
+          "price": 2.79,
+          "unit": "2lb"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Chana Dal 2lb",
+          "price": 2.89,
+          "unit": "2lb"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Chana Dal 2lb",
+          "price": 2.99,
+          "unit": "2lb"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Chana Dal 2lb",
+          "price": 2.99,
+          "unit": "2lb"
+        },
+        {
+          "store_id": "fec297a6-f6fe-4e44-a351-1ae925c2c856",
+          "raw_name": "Channa Dal 2lb",
+          "price": 3.29,
+          "unit": "2lb"
+        },
+        {
+          "store_id": "d8aaaf0f-9f46-41a8-9181-aae1a904d16f",
+          "raw_name": "Channa Dal 2lb",
+          "price": 3.29,
+          "unit": "2lb"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Chana Dal 2lb",
+          "price": 3.49,
+          "unit": "2lb"
+        }
+      ]
+    },
+    {
+      "name": "moong dal",
+      "category": "lentils_dals",
+      "aliases": [
+        "mung dal",
+        "green gram",
+        "split mung bean",
+        "pesara pappu",
+        "payatham paruppu",
+        "moong daal"
+      ],
+      "unit": "lb",
+      "thumbnail": "🫘",
+      "cheapest_store": "India Metro Hypermarket - Bellevue",
+      "cheapest_price": 2.99,
+      "savings": 1.0,
+      "prices": [
+        {
+          "store_id": "41d5a237-230c-4f19-a474-0fa965c6814a",
+          "raw_name": "Moong Dal 2lb",
+          "price": 2.99,
+          "unit": "2lb"
+        },
+        {
+          "store_id": "8a1b8d40-c805-4afc-95c3-804e230b14b0",
+          "raw_name": "Mung Dal 2lb",
+          "price": 3.29,
+          "unit": "2lb"
+        },
+        {
+          "store_id": "c902a532-146b-4c20-a03b-06fc9bef57c4",
+          "raw_name": "Mung Dal 2lb",
+          "price": 3.29,
+          "unit": "2lb"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Moong Dal 2lb",
+          "price": 3.39,
+          "unit": "2lb"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Moong Dal 2lb",
+          "price": 3.49,
+          "unit": "2lb"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Moong Dal 2lb",
+          "price": 3.49,
+          "unit": "2lb"
+        },
+        {
+          "store_id": "fec297a6-f6fe-4e44-a351-1ae925c2c856",
+          "raw_name": "Green Gram Split 2lb",
+          "price": 3.79,
+          "unit": "2lb"
+        },
+        {
+          "store_id": "d8aaaf0f-9f46-41a8-9181-aae1a904d16f",
+          "raw_name": "Green Gram Split 2lb",
+          "price": 3.79,
+          "unit": "2lb"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Yellow Moong Dal 2lb",
+          "price": 3.99,
+          "unit": "2lb"
+        }
+      ]
+    },
+    {
+      "name": "toor dal",
+      "category": "lentils_dals",
+      "aliases": [
+        "arhar dal",
+        "pigeon peas",
+        "tuvar dal",
+        "togari bele",
+        "kandi pappu",
+        "toor daal"
+      ],
+      "unit": "lb",
+      "thumbnail": "🫘",
+      "cheapest_store": "India Metro Hypermarket - Bellevue",
+      "cheapest_price": 3.49,
+      "savings": 1.0,
+      "prices": [
+        {
+          "store_id": "41d5a237-230c-4f19-a474-0fa965c6814a",
+          "raw_name": "Toor Dal 2lb",
+          "price": 3.49,
+          "unit": "2lb"
+        },
+        {
+          "store_id": "8a1b8d40-c805-4afc-95c3-804e230b14b0",
+          "raw_name": "Arhar Dal 2lb",
+          "price": 3.79,
+          "unit": "2lb"
+        },
+        {
+          "store_id": "c902a532-146b-4c20-a03b-06fc9bef57c4",
+          "raw_name": "Arhar Dal 2lb",
+          "price": 3.79,
+          "unit": "2lb"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Toor Dal 2lb",
+          "price": 3.89,
+          "unit": "2lb"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Toor Dal 2lb",
+          "price": 3.99,
+          "unit": "2lb"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Toor Dal 2lb",
+          "price": 3.99,
+          "unit": "2lb"
+        },
+        {
+          "store_id": "fec297a6-f6fe-4e44-a351-1ae925c2c856",
+          "raw_name": "Toor Daal 2lb",
+          "price": 4.29,
+          "unit": "2lb"
+        },
+        {
+          "store_id": "d8aaaf0f-9f46-41a8-9181-aae1a904d16f",
+          "raw_name": "Toor Daal 2lb",
+          "price": 4.29,
+          "unit": "2lb"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Toor Dal 2lb",
+          "price": 4.49,
+          "unit": "2lb"
+        }
+      ]
+    },
+    {
+      "name": "urad dal",
+      "category": "lentils_dals",
+      "aliases": [
+        "black gram",
+        "split black gram",
+        "minapa pappu",
+        "ulundu paruppu",
+        "urad daal"
+      ],
+      "unit": "lb",
+      "thumbnail": "🫘",
+      "cheapest_store": "India Metro Hypermarket - Bellevue",
+      "cheapest_price": 3.29,
+      "savings": 0.9,
+      "prices": [
+        {
+          "store_id": "41d5a237-230c-4f19-a474-0fa965c6814a",
+          "raw_name": "Urad Dal 2lb",
+          "price": 3.29,
+          "unit": "2lb"
+        },
+        {
+          "store_id": "8a1b8d40-c805-4afc-95c3-804e230b14b0",
+          "raw_name": "Urad Daal 2lb",
+          "price": 3.49,
+          "unit": "2lb"
+        },
+        {
+          "store_id": "c902a532-146b-4c20-a03b-06fc9bef57c4",
+          "raw_name": "Urad Daal 2lb",
+          "price": 3.49,
+          "unit": "2lb"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Urad Dal 2lb",
+          "price": 3.59,
+          "unit": "2lb"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Urad Dal 2lb",
+          "price": 3.79,
+          "unit": "2lb"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Urad Dal 2lb",
+          "price": 3.79,
+          "unit": "2lb"
+        },
+        {
+          "store_id": "fec297a6-f6fe-4e44-a351-1ae925c2c856",
+          "raw_name": "Black Gram Split 2lb",
+          "price": 3.99,
+          "unit": "2lb"
+        },
+        {
+          "store_id": "d8aaaf0f-9f46-41a8-9181-aae1a904d16f",
+          "raw_name": "Black Gram Split 2lb",
+          "price": 3.99,
+          "unit": "2lb"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Urad Dal 2lb",
+          "price": 4.19,
+          "unit": "2lb"
+        }
+      ]
+    },
+    {
+      "name": "goat leg",
+      "category": "meat_goat_lamb",
+      "aliases": [
+        "raan",
+        "goat raan",
+        "leg of goat"
+      ],
+      "unit": "lb",
+      "thumbnail": "🍖",
+      "cheapest_store": "India Metro Hypermarket - Bellevue",
+      "cheapest_price": 9.99,
+      "savings": 4.0,
+      "prices": [
+        {
+          "store_id": "41d5a237-230c-4f19-a474-0fa965c6814a",
+          "raw_name": "Goat Leg",
+          "price": 9.99,
+          "unit": "lb"
+        },
+        {
+          "store_id": "9e6b20f7-bb58-4232-b2b2-c98f970c15ed",
+          "raw_name": "Goat Leg (Raan) Halal",
+          "price": 10.99,
+          "unit": "lb"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Goat Raan",
+          "price": 11.99,
+          "unit": "lb"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Goat Raan",
+          "price": 11.99,
+          "unit": "lb"
+        },
+        {
+          "store_id": "508024d0-fe0e-4a52-85b5-84fbd9aeb465",
+          "raw_name": "Goat Leg Halal",
+          "price": 13.99,
+          "unit": "lb"
+        }
+      ]
+    },
+    {
+      "name": "goat meat",
+      "category": "meat_goat_lamb",
+      "aliases": [
+        "mutton",
+        "goat curry cut",
+        "bakra",
+        "chevon",
+        "goat with bone"
+      ],
+      "unit": "lb",
+      "thumbnail": "🐐",
+      "cheapest_store": "India Metro Hypermarket - Bellevue",
+      "cheapest_price": 8.49,
+      "savings": 3.51,
+      "prices": [
+        {
+          "store_id": "41d5a237-230c-4f19-a474-0fa965c6814a",
+          "raw_name": "Goat Curry Cut",
+          "price": 8.49,
+          "unit": "lb"
+        },
+        {
+          "store_id": "9e6b20f7-bb58-4232-b2b2-c98f970c15ed",
+          "raw_name": "Goat Curry Cut Halal",
+          "price": 8.99,
+          "unit": "lb"
+        },
+        {
+          "store_id": "8a1b8d40-c805-4afc-95c3-804e230b14b0",
+          "raw_name": "Mutton Curry Cut",
+          "price": 9.49,
+          "unit": "lb"
+        },
+        {
+          "store_id": "c902a532-146b-4c20-a03b-06fc9bef57c4",
+          "raw_name": "Mutton Curry Cut",
+          "price": 9.49,
+          "unit": "lb"
+        },
+        {
+          "store_id": "fec297a6-f6fe-4e44-a351-1ae925c2c856",
+          "raw_name": "Goat Meat",
+          "price": 9.79,
+          "unit": "lb"
+        },
+        {
+          "store_id": "d8aaaf0f-9f46-41a8-9181-aae1a904d16f",
+          "raw_name": "Goat Meat",
+          "price": 9.79,
+          "unit": "lb"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Goat Meat w/ Bone",
+          "price": 9.99,
+          "unit": "lb"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Goat Meat w/ Bone",
+          "price": 9.99,
+          "unit": "lb"
+        },
+        {
+          "store_id": "508024d0-fe0e-4a52-85b5-84fbd9aeb465",
+          "raw_name": "Goat Curry Cut Hand Slaughtered",
+          "price": 12.0,
+          "unit": "lb"
+        }
+      ]
+    },
+    {
+      "name": "lamb chops",
+      "category": "meat_goat_lamb",
+      "aliases": [
+        "lamb rack",
+        "lamb cutlet",
+        "chaamp"
+      ],
+      "unit": "lb",
+      "thumbnail": "🥩",
+      "cheapest_store": "India Metro Hypermarket - Bellevue",
+      "cheapest_price": 11.99,
+      "savings": 3.0,
+      "prices": [
+        {
+          "store_id": "41d5a237-230c-4f19-a474-0fa965c6814a",
+          "raw_name": "Lamb Chops",
+          "price": 11.99,
+          "unit": "lb"
+        },
+        {
+          "store_id": "9e6b20f7-bb58-4232-b2b2-c98f970c15ed",
+          "raw_name": "Lamb Chops Halal",
+          "price": 12.99,
+          "unit": "lb"
+        },
+        {
+          "store_id": "508024d0-fe0e-4a52-85b5-84fbd9aeb465",
+          "raw_name": "Lamb Chops Hand Slaughtered",
+          "price": 14.49,
+          "unit": "lb"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Lamb Rack",
+          "price": 14.99,
+          "unit": "lb"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Lamb Rack",
+          "price": 14.99,
+          "unit": "lb"
+        }
+      ]
+    },
+    {
+      "name": "chicken breast",
+      "category": "meat_poultry",
+      "aliases": [
+        "boneless chicken",
+        "chicken boneless",
+        "breast fillet"
+      ],
+      "unit": "lb",
+      "thumbnail": "🍗",
+      "cheapest_store": "India Metro Hypermarket - Bellevue",
+      "cheapest_price": 4.29,
+      "savings": 0.7,
+      "prices": [
+        {
+          "store_id": "41d5a237-230c-4f19-a474-0fa965c6814a",
+          "raw_name": "Chicken Breast Halal",
+          "price": 4.29,
+          "unit": "lb"
+        },
+        {
+          "store_id": "9e6b20f7-bb58-4232-b2b2-c98f970c15ed",
+          "raw_name": "Boneless Chicken Breast Halal",
+          "price": 4.49,
+          "unit": "lb"
+        },
+        {
+          "store_id": "8a1b8d40-c805-4afc-95c3-804e230b14b0",
+          "raw_name": "Chicken Boneless",
+          "price": 4.79,
+          "unit": "lb"
+        },
+        {
+          "store_id": "c902a532-146b-4c20-a03b-06fc9bef57c4",
+          "raw_name": "Chicken Boneless",
+          "price": 4.79,
+          "unit": "lb"
+        },
+        {
+          "store_id": "fec297a6-f6fe-4e44-a351-1ae925c2c856",
+          "raw_name": "Boneless Chicken",
+          "price": 4.89,
+          "unit": "lb"
+        },
+        {
+          "store_id": "d8aaaf0f-9f46-41a8-9181-aae1a904d16f",
+          "raw_name": "Boneless Chicken",
+          "price": 4.89,
+          "unit": "lb"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Chicken Breast Boneless",
+          "price": 4.99,
+          "unit": "lb"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Chicken Breast Boneless",
+          "price": 4.99,
+          "unit": "lb"
+        },
+        {
+          "store_id": "508024d0-fe0e-4a52-85b5-84fbd9aeb465",
+          "raw_name": "Boneless Breast Halal",
+          "price": 4.99,
+          "unit": "lb"
+        }
+      ]
+    },
+    {
+      "name": "chicken drumstick",
+      "category": "meat_poultry",
+      "aliases": [
+        "chicken legs",
+        "chicken leg quarter",
+        "tangdi"
+      ],
+      "unit": "lb",
+      "thumbnail": "🍗",
+      "cheapest_store": "India Metro Hypermarket - Bellevue",
+      "cheapest_price": 2.19,
+      "savings": 1.3,
+      "prices": [
+        {
+          "store_id": "41d5a237-230c-4f19-a474-0fa965c6814a",
+          "raw_name": "Chicken Leg Quarter",
+          "price": 2.19,
+          "unit": "lb"
+        },
+        {
+          "store_id": "9e6b20f7-bb58-4232-b2b2-c98f970c15ed",
+          "raw_name": "Chicken Drumsticks Halal",
+          "price": 2.29,
+          "unit": "lb"
+        },
+        {
+          "store_id": "8a1b8d40-c805-4afc-95c3-804e230b14b0",
+          "raw_name": "Chicken Drumstick",
+          "price": 2.49,
+          "unit": "lb"
+        },
+        {
+          "store_id": "c902a532-146b-4c20-a03b-06fc9bef57c4",
+          "raw_name": "Chicken Drumstick",
+          "price": 2.49,
+          "unit": "lb"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Chicken Legs",
+          "price": 2.79,
+          "unit": "lb"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Chicken Legs",
+          "price": 2.79,
+          "unit": "lb"
+        },
+        {
+          "store_id": "508024d0-fe0e-4a52-85b5-84fbd9aeb465",
+          "raw_name": "Chicken Drumstick Halal",
+          "price": 3.49,
+          "unit": "lb"
+        }
+      ]
+    },
+    {
+      "name": "chicken whole",
+      "category": "meat_poultry",
+      "aliases": [
+        "whole chicken",
+        "fresh chicken",
+        "halal chicken",
+        "chicken fresh",
+        "murgh"
+      ],
+      "unit": "lb",
+      "thumbnail": "🐔",
+      "cheapest_store": "Shalimar Grocery - Redmond",
+      "cheapest_price": 2.49,
+      "savings": 0.5,
+      "prices": [
+        {
+          "store_id": "9e6b20f7-bb58-4232-b2b2-c98f970c15ed",
+          "raw_name": "Whole Chicken Halal",
+          "price": 2.49,
+          "unit": "lb"
+        },
+        {
+          "store_id": "41d5a237-230c-4f19-a474-0fa965c6814a",
+          "raw_name": "Halal Chicken",
+          "price": 2.69,
+          "unit": "lb"
+        },
+        {
+          "store_id": "8a1b8d40-c805-4afc-95c3-804e230b14b0",
+          "raw_name": "Halal Chicken Whole",
+          "price": 2.79,
+          "unit": "lb"
+        },
+        {
+          "store_id": "c902a532-146b-4c20-a03b-06fc9bef57c4",
+          "raw_name": "Halal Chicken Whole",
+          "price": 2.79,
+          "unit": "lb"
+        },
+        {
+          "store_id": "fec297a6-f6fe-4e44-a351-1ae925c2c856",
+          "raw_name": "Whole Chicken",
+          "price": 2.89,
+          "unit": "lb"
+        },
+        {
+          "store_id": "d8aaaf0f-9f46-41a8-9181-aae1a904d16f",
+          "raw_name": "Whole Chicken",
+          "price": 2.89,
+          "unit": "lb"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Fresh Whole Chicken",
+          "price": 2.99,
+          "unit": "lb"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Fresh Whole Chicken",
+          "price": 2.99,
+          "unit": "lb"
+        },
+        {
+          "store_id": "508024d0-fe0e-4a52-85b5-84fbd9aeb465",
+          "raw_name": "Whole Chicken Hand Slaughtered",
+          "price": 2.99,
+          "unit": "lb"
+        }
+      ]
+    },
+    {
+      "name": "chicken wings",
+      "category": "meat_poultry",
+      "aliases": [
+        "wings",
+        "party wings",
+        "chicken wing"
+      ],
+      "unit": "lb",
+      "thumbnail": "🍗",
+      "cheapest_store": "India Metro Hypermarket - Bellevue",
+      "cheapest_price": 3.29,
+      "savings": 0.7,
+      "prices": [
+        {
+          "store_id": "41d5a237-230c-4f19-a474-0fa965c6814a",
+          "raw_name": "Chicken Wings",
+          "price": 3.29,
+          "unit": "lb"
+        },
+        {
+          "store_id": "9e6b20f7-bb58-4232-b2b2-c98f970c15ed",
+          "raw_name": "Chicken Wings Halal",
+          "price": 3.49,
+          "unit": "lb"
+        },
+        {
+          "store_id": "8a1b8d40-c805-4afc-95c3-804e230b14b0",
+          "raw_name": "Chicken Wings",
+          "price": 3.69,
+          "unit": "lb"
+        },
+        {
+          "store_id": "c902a532-146b-4c20-a03b-06fc9bef57c4",
+          "raw_name": "Chicken Wings",
+          "price": 3.69,
+          "unit": "lb"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Party Wings",
+          "price": 3.99,
+          "unit": "lb"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Party Wings",
+          "price": 3.99,
+          "unit": "lb"
+        },
+        {
+          "store_id": "508024d0-fe0e-4a52-85b5-84fbd9aeb465",
+          "raw_name": "Chicken Wings Halal",
+          "price": 3.99,
+          "unit": "lb"
+        }
+      ]
+    },
+    {
+      "name": "cilantro",
+      "category": "produce",
+      "aliases": [
+        "dhania",
+        "coriander",
+        "coriander leaves",
+        "hara dhania",
+        "kothamalli",
+        "kothimeera",
+        "fresh coriander"
+      ],
+      "unit": "bunch",
+      "thumbnail": "🌿",
+      "cheapest_store": "India Metro Hypermarket - Bellevue",
+      "cheapest_price": 0.69,
+      "savings": 0.6,
+      "prices": [
+        {
+          "store_id": "41d5a237-230c-4f19-a474-0fa965c6814a",
+          "raw_name": "Cilantro / Dhania",
+          "price": 0.69,
+          "unit": "bunch"
+        },
+        {
+          "store_id": "8a1b8d40-c805-4afc-95c3-804e230b14b0",
+          "raw_name": "Hara Dhania",
+          "price": 0.79,
+          "unit": "bunch"
+        },
+        {
+          "store_id": "c902a532-146b-4c20-a03b-06fc9bef57c4",
+          "raw_name": "Hara Dhania",
+          "price": 0.79,
+          "unit": "bunch"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Cilantro (Dhania)",
+          "price": 0.99,
+          "unit": "bunch"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Cilantro (Dhania)",
+          "price": 0.99,
+          "unit": "bunch"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Dhania",
+          "price": 0.99,
+          "unit": "bunch"
+        },
+        {
+          "store_id": "fec297a6-f6fe-4e44-a351-1ae925c2c856",
+          "raw_name": "Coriander Leaves",
+          "price": 1.09,
+          "unit": "bunch"
+        },
+        {
+          "store_id": "d8aaaf0f-9f46-41a8-9181-aae1a904d16f",
+          "raw_name": "Coriander Leaves",
+          "price": 1.09,
+          "unit": "bunch"
+        },
+        {
+          "store_id": "9e6b20f7-bb58-4232-b2b2-c98f970c15ed",
+          "raw_name": "Cilantro",
+          "price": 1.29,
+          "unit": "bunch"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Fresh Cilantro",
+          "price": 1.29,
+          "unit": "bunch"
+        }
+      ]
+    },
+    {
+      "name": "curry leaves",
+      "category": "produce",
+      "aliases": [
+        "kadi patta",
+        "curry leaf",
+        "karivepaku",
+        "karivembu",
+        "kari patta",
+        "sweet neem leaves"
+      ],
+      "unit": "bunch",
+      "thumbnail": "🍃",
+      "cheapest_store": "India Metro Hypermarket - Bellevue",
+      "cheapest_price": 0.99,
+      "savings": 0.8,
+      "prices": [
+        {
+          "store_id": "41d5a237-230c-4f19-a474-0fa965c6814a",
+          "raw_name": "Kari Patta",
+          "price": 0.99,
+          "unit": "bunch"
+        },
+        {
+          "store_id": "8a1b8d40-c805-4afc-95c3-804e230b14b0",
+          "raw_name": "Kari Patta",
+          "price": 1.29,
+          "unit": "bunch"
+        },
+        {
+          "store_id": "c902a532-146b-4c20-a03b-06fc9bef57c4",
+          "raw_name": "Kari Patta",
+          "price": 1.29,
+          "unit": "bunch"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Curry Leaf",
+          "price": 1.39,
+          "unit": "bunch"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Curry Leaves (Kadi Patta)",
+          "price": 1.49,
+          "unit": "bunch"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Curry Leaves (Kadi Patta)",
+          "price": 1.49,
+          "unit": "bunch"
+        },
+        {
+          "store_id": "fec297a6-f6fe-4e44-a351-1ae925c2c856",
+          "raw_name": "Curry Leaves",
+          "price": 1.59,
+          "unit": "bunch"
+        },
+        {
+          "store_id": "d8aaaf0f-9f46-41a8-9181-aae1a904d16f",
+          "raw_name": "Curry Leaves",
+          "price": 1.59,
+          "unit": "bunch"
+        },
+        {
+          "store_id": "9e6b20f7-bb58-4232-b2b2-c98f970c15ed",
+          "raw_name": "Curry Leaves",
+          "price": 1.69,
+          "unit": "bunch"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Fresh Curry Leaves",
+          "price": 1.79,
+          "unit": "bunch"
+        }
+      ]
+    },
+    {
+      "name": "eggplant",
+      "category": "produce",
+      "aliases": [
+        "baingan",
+        "brinjal",
+        "kathirikai",
+        "vankaya",
+        "indian eggplant",
+        "baby eggplant"
+      ],
+      "unit": "lb",
+      "thumbnail": "🍆",
+      "cheapest_store": "India Metro Hypermarket - Bellevue",
+      "cheapest_price": 1.99,
+      "savings": 1.3,
+      "prices": [
+        {
+          "store_id": "41d5a237-230c-4f19-a474-0fa965c6814a",
+          "raw_name": "Indian Eggplant",
+          "price": 1.99,
+          "unit": "lb"
+        },
+        {
+          "store_id": "fec297a6-f6fe-4e44-a351-1ae925c2c856",
+          "raw_name": "Baby Eggplant",
+          "price": 2.29,
+          "unit": "lb"
+        },
+        {
+          "store_id": "d8aaaf0f-9f46-41a8-9181-aae1a904d16f",
+          "raw_name": "Baby Eggplant",
+          "price": 2.29,
+          "unit": "lb"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Indian Eggplant (Baingan)",
+          "price": 2.49,
+          "unit": "lb"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Indian Eggplant (Baingan)",
+          "price": 2.49,
+          "unit": "lb"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Brinjal",
+          "price": 2.69,
+          "unit": "lb"
+        },
+        {
+          "store_id": "8a1b8d40-c805-4afc-95c3-804e230b14b0",
+          "raw_name": "Baingan",
+          "price": 2.79,
+          "unit": "lb"
+        },
+        {
+          "store_id": "c902a532-146b-4c20-a03b-06fc9bef57c4",
+          "raw_name": "Baingan",
+          "price": 2.79,
+          "unit": "lb"
+        },
+        {
+          "store_id": "9e6b20f7-bb58-4232-b2b2-c98f970c15ed",
+          "raw_name": "Eggplant",
+          "price": 2.99,
+          "unit": "lb"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Baby Eggplant",
+          "price": 3.29,
+          "unit": "lb"
+        }
+      ]
+    },
+    {
+      "name": "garlic",
+      "category": "produce",
+      "aliases": [
+        "lahsun",
+        "lehsun",
+        "poondu",
+        "vellulli",
+        "fresh garlic",
+        "garlic bulb"
+      ],
+      "unit": "lb",
+      "thumbnail": "🧄",
+      "cheapest_store": "India Metro Hypermarket - Bellevue",
+      "cheapest_price": 3.49,
+      "savings": 1.5,
+      "prices": [
+        {
+          "store_id": "41d5a237-230c-4f19-a474-0fa965c6814a",
+          "raw_name": "Lahsun / Garlic",
+          "price": 3.49,
+          "unit": "lb"
+        },
+        {
+          "store_id": "fec297a6-f6fe-4e44-a351-1ae925c2c856",
+          "raw_name": "Garlic Fresh",
+          "price": 3.79,
+          "unit": "lb"
+        },
+        {
+          "store_id": "d8aaaf0f-9f46-41a8-9181-aae1a904d16f",
+          "raw_name": "Garlic Fresh",
+          "price": 3.79,
+          "unit": "lb"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Garlic (Lahsun)",
+          "price": 3.99,
+          "unit": "lb"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Garlic (Lahsun)",
+          "price": 3.99,
+          "unit": "lb"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Garlic",
+          "price": 4.19,
+          "unit": "lb"
+        },
+        {
+          "store_id": "8a1b8d40-c805-4afc-95c3-804e230b14b0",
+          "raw_name": "Lahsun",
+          "price": 4.29,
+          "unit": "lb"
+        },
+        {
+          "store_id": "c902a532-146b-4c20-a03b-06fc9bef57c4",
+          "raw_name": "Lahsun",
+          "price": 4.29,
+          "unit": "lb"
+        },
+        {
+          "store_id": "9e6b20f7-bb58-4232-b2b2-c98f970c15ed",
+          "raw_name": "Garlic",
+          "price": 4.49,
+          "unit": "lb"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Fresh Garlic",
+          "price": 4.99,
+          "unit": "lb"
+        }
+      ]
+    },
+    {
+      "name": "ginger",
+      "category": "produce",
+      "aliases": [
+        "adrak",
+        "inji",
+        "allam",
+        "shunti",
+        "fresh ginger",
+        "ginger root"
+      ],
+      "unit": "lb",
+      "thumbnail": "🪱",
+      "cheapest_store": "India Metro Hypermarket - Bellevue",
+      "cheapest_price": 4.49,
+      "savings": 1.5,
+      "prices": [
+        {
+          "store_id": "41d5a237-230c-4f19-a474-0fa965c6814a",
+          "raw_name": "Adrak / Ginger",
+          "price": 4.49,
+          "unit": "lb"
+        },
+        {
+          "store_id": "fec297a6-f6fe-4e44-a351-1ae925c2c856",
+          "raw_name": "Ginger Root",
+          "price": 4.79,
+          "unit": "lb"
+        },
+        {
+          "store_id": "d8aaaf0f-9f46-41a8-9181-aae1a904d16f",
+          "raw_name": "Ginger Root",
+          "price": 4.79,
+          "unit": "lb"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Fresh Ginger (Adrak)",
+          "price": 4.99,
+          "unit": "lb"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Fresh Ginger (Adrak)",
+          "price": 4.99,
+          "unit": "lb"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Fresh Ginger",
+          "price": 5.29,
+          "unit": "lb"
+        },
+        {
+          "store_id": "8a1b8d40-c805-4afc-95c3-804e230b14b0",
+          "raw_name": "Adrak",
+          "price": 5.49,
+          "unit": "lb"
+        },
+        {
+          "store_id": "c902a532-146b-4c20-a03b-06fc9bef57c4",
+          "raw_name": "Adrak",
+          "price": 5.49,
+          "unit": "lb"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Fresh Ginger Root",
+          "price": 5.49,
+          "unit": "lb"
+        },
+        {
+          "store_id": "9e6b20f7-bb58-4232-b2b2-c98f970c15ed",
+          "raw_name": "Ginger",
+          "price": 5.99,
+          "unit": "lb"
+        }
+      ]
+    },
+    {
+      "name": "green chili",
+      "category": "produce",
+      "aliases": [
+        "hari mirch",
+        "green chilli",
+        "green pepper indian",
+        "pachai milagai",
+        "mirchi",
+        "chilli green"
+      ],
+      "unit": "lb",
+      "thumbnail": "🌶️",
+      "cheapest_store": "India Metro Hypermarket - Bellevue",
+      "cheapest_price": 2.49,
+      "savings": 1.0,
+      "prices": [
+        {
+          "store_id": "41d5a237-230c-4f19-a474-0fa965c6814a",
+          "raw_name": "Hari Mirch",
+          "price": 2.49,
+          "unit": "lb"
+        },
+        {
+          "store_id": "fec297a6-f6fe-4e44-a351-1ae925c2c856",
+          "raw_name": "Green Chili",
+          "price": 2.79,
+          "unit": "lb"
+        },
+        {
+          "store_id": "d8aaaf0f-9f46-41a8-9181-aae1a904d16f",
+          "raw_name": "Green Chili",
+          "price": 2.79,
+          "unit": "lb"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Green Chilli (Hari Mirch)",
+          "price": 2.99,
+          "unit": "lb"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Green Chilli (Hari Mirch)",
+          "price": 2.99,
+          "unit": "lb"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Green Chilli",
+          "price": 3.19,
+          "unit": "lb"
+        },
+        {
+          "store_id": "8a1b8d40-c805-4afc-95c3-804e230b14b0",
+          "raw_name": "Hari Mirch",
+          "price": 3.29,
+          "unit": "lb"
+        },
+        {
+          "store_id": "c902a532-146b-4c20-a03b-06fc9bef57c4",
+          "raw_name": "Hari Mirch",
+          "price": 3.29,
+          "unit": "lb"
+        },
+        {
+          "store_id": "9e6b20f7-bb58-4232-b2b2-c98f970c15ed",
+          "raw_name": "Green Chili",
+          "price": 3.49,
+          "unit": "lb"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Green Chili Pepper",
+          "price": 3.49,
+          "unit": "lb"
+        }
+      ]
+    },
+    {
+      "name": "okra",
+      "category": "produce",
+      "aliases": [
+        "bhindi",
+        "lady finger",
+        "ladyfinger",
+        "vendakkai",
+        "bendakaya",
+        "bhendi"
+      ],
+      "unit": "lb",
+      "thumbnail": "🥦",
+      "cheapest_store": "India Metro Hypermarket - Bellevue",
+      "cheapest_price": 2.99,
+      "savings": 1.3,
+      "prices": [
+        {
+          "store_id": "41d5a237-230c-4f19-a474-0fa965c6814a",
+          "raw_name": "Lady Finger / Bhindi",
+          "price": 2.99,
+          "unit": "lb"
+        },
+        {
+          "store_id": "fec297a6-f6fe-4e44-a351-1ae925c2c856",
+          "raw_name": "Lady Finger",
+          "price": 3.29,
+          "unit": "lb"
+        },
+        {
+          "store_id": "d8aaaf0f-9f46-41a8-9181-aae1a904d16f",
+          "raw_name": "Lady Finger",
+          "price": 3.29,
+          "unit": "lb"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Okra (Bhindi)",
+          "price": 3.49,
+          "unit": "lb"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Okra (Bhindi)",
+          "price": 3.49,
+          "unit": "lb"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Bhindi",
+          "price": 3.59,
+          "unit": "lb"
+        },
+        {
+          "store_id": "8a1b8d40-c805-4afc-95c3-804e230b14b0",
+          "raw_name": "Bhindi / Lady Finger",
+          "price": 3.79,
+          "unit": "lb"
+        },
+        {
+          "store_id": "c902a532-146b-4c20-a03b-06fc9bef57c4",
+          "raw_name": "Bhindi / Lady Finger",
+          "price": 3.79,
+          "unit": "lb"
+        },
+        {
+          "store_id": "9e6b20f7-bb58-4232-b2b2-c98f970c15ed",
+          "raw_name": "Okra",
+          "price": 3.99,
+          "unit": "lb"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Indian Okra",
+          "price": 4.29,
+          "unit": "lb"
+        }
+      ]
+    },
+    {
+      "name": "onion",
+      "category": "produce",
+      "aliases": [
+        "pyaz",
+        "pyaaz",
+        "kanda",
+        "vengayam",
+        "ullipayalu",
+        "ulli",
+        "red onion",
+        "onion red",
+        "onion indian",
+        "desi onion",
+        "pearl onion",
+        "shallot",
+        "small onion",
+        "sambar onion"
+      ],
+      "unit": "lb",
+      "thumbnail": "🧅",
+      "cheapest_store": "Apna Bazar - Redmond",
+      "cheapest_price": 1.19,
+      "savings": 0.4,
+      "prices": [
+        {
+          "store_id": "8a1b8d40-c805-4afc-95c3-804e230b14b0",
+          "raw_name": "Red Onion",
+          "price": 1.19,
+          "unit": "lb"
+        },
+        {
+          "store_id": "c902a532-146b-4c20-a03b-06fc9bef57c4",
+          "raw_name": "Red Onion",
+          "price": 1.19,
+          "unit": "lb"
+        },
+        {
+          "store_id": "41d5a237-230c-4f19-a474-0fa965c6814a",
+          "raw_name": "Onion Red",
+          "price": 1.25,
+          "unit": "lb"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Onion (Indian)",
+          "price": 1.29,
+          "unit": "lb"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Onion (Indian)",
+          "price": 1.29,
+          "unit": "lb"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Red Onion",
+          "price": 1.35,
+          "unit": "lb"
+        },
+        {
+          "store_id": "fec297a6-f6fe-4e44-a351-1ae925c2c856",
+          "raw_name": "Pyaz / Onion",
+          "price": 1.39,
+          "unit": "lb"
+        },
+        {
+          "store_id": "d8aaaf0f-9f46-41a8-9181-aae1a904d16f",
+          "raw_name": "Pyaz / Onion",
+          "price": 1.39,
+          "unit": "lb"
+        },
+        {
+          "store_id": "9e6b20f7-bb58-4232-b2b2-c98f970c15ed",
+          "raw_name": "Onion",
+          "price": 1.49,
+          "unit": "lb"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Red Onion Fresh",
+          "price": 1.59,
+          "unit": "lb"
+        }
+      ]
+    },
+    {
+      "name": "potato",
+      "category": "produce",
+      "aliases": [
+        "aloo",
+        "aaloo",
+        "batata",
+        "urulai kilangu",
+        "potato indian",
+        "bangala dumpa"
+      ],
+      "unit": "lb",
+      "thumbnail": "🥔",
+      "cheapest_store": "India Metro Hypermarket - Bellevue",
+      "cheapest_price": 0.69,
+      "savings": 0.4,
+      "prices": [
+        {
+          "store_id": "41d5a237-230c-4f19-a474-0fa965c6814a",
+          "raw_name": "Potato",
+          "price": 0.69,
+          "unit": "lb"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Potato (Aloo)",
+          "price": 0.79,
+          "unit": "lb"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Potato (Aloo)",
+          "price": 0.79,
+          "unit": "lb"
+        },
+        {
+          "store_id": "8a1b8d40-c805-4afc-95c3-804e230b14b0",
+          "raw_name": "Aloo / Potato",
+          "price": 0.89,
+          "unit": "lb"
+        },
+        {
+          "store_id": "c902a532-146b-4c20-a03b-06fc9bef57c4",
+          "raw_name": "Aloo / Potato",
+          "price": 0.89,
+          "unit": "lb"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Potato",
+          "price": 0.89,
+          "unit": "lb"
+        },
+        {
+          "store_id": "fec297a6-f6fe-4e44-a351-1ae925c2c856",
+          "raw_name": "Potato",
+          "price": 0.99,
+          "unit": "lb"
+        },
+        {
+          "store_id": "d8aaaf0f-9f46-41a8-9181-aae1a904d16f",
+          "raw_name": "Potato",
+          "price": 0.99,
+          "unit": "lb"
+        },
+        {
+          "store_id": "9e6b20f7-bb58-4232-b2b2-c98f970c15ed",
+          "raw_name": "Aloo",
+          "price": 0.99,
+          "unit": "lb"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Potato Fresh",
+          "price": 1.09,
+          "unit": "lb"
+        }
+      ]
+    },
+    {
+      "name": "tomato",
+      "category": "produce",
+      "aliases": [
+        "tamatar",
+        "thakkali",
+        "tomato indian",
+        "desi tomato",
+        "roma tomato",
+        "vine tomato"
+      ],
+      "unit": "lb",
+      "thumbnail": "🍅",
+      "cheapest_store": "India Metro Hypermarket - Bellevue",
+      "cheapest_price": 1.39,
+      "savings": 0.5,
+      "prices": [
+        {
+          "store_id": "41d5a237-230c-4f19-a474-0fa965c6814a",
+          "raw_name": "Tomato Indian",
+          "price": 1.39,
+          "unit": "lb"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Tomato (Indian)",
+          "price": 1.49,
+          "unit": "lb"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Tomato (Indian)",
+          "price": 1.49,
+          "unit": "lb"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Roma Tomato",
+          "price": 1.49,
+          "unit": "lb"
+        },
+        {
+          "store_id": "8a1b8d40-c805-4afc-95c3-804e230b14b0",
+          "raw_name": "Desi Tomato",
+          "price": 1.59,
+          "unit": "lb"
+        },
+        {
+          "store_id": "c902a532-146b-4c20-a03b-06fc9bef57c4",
+          "raw_name": "Desi Tomato",
+          "price": 1.59,
+          "unit": "lb"
+        },
+        {
+          "store_id": "fec297a6-f6fe-4e44-a351-1ae925c2c856",
+          "raw_name": "Tamatar",
+          "price": 1.69,
+          "unit": "lb"
+        },
+        {
+          "store_id": "d8aaaf0f-9f46-41a8-9181-aae1a904d16f",
+          "raw_name": "Tamatar",
+          "price": 1.69,
+          "unit": "lb"
+        },
+        {
+          "store_id": "9e6b20f7-bb58-4232-b2b2-c98f970c15ed",
+          "raw_name": "Tomato",
+          "price": 1.79,
+          "unit": "lb"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Desi Tomato",
+          "price": 1.89,
+          "unit": "lb"
+        }
+      ]
+    },
+    {
+      "name": "basmati rice",
+      "category": "rice",
+      "aliases": [
+        "basmati",
+        "aged basmati",
+        "long grain basmati",
+        "india gate basmati",
+        "daawat basmati",
+        "royal basmati",
+        "tilda basmati",
+        "chawal"
+      ],
+      "unit": "lb",
+      "thumbnail": "🍚",
+      "cheapest_store": "India Metro Hypermarket - Bellevue",
+      "cheapest_price": 13.99,
+      "savings": 3.5,
+      "prices": [
+        {
+          "store_id": "41d5a237-230c-4f19-a474-0fa965c6814a",
+          "raw_name": "India Gate Basmati 10lb",
+          "price": 13.99,
+          "unit": "10lb"
+        },
+        {
+          "store_id": "8a1b8d40-c805-4afc-95c3-804e230b14b0",
+          "raw_name": "Daawat Basmati Rice 10lb",
+          "price": 14.99,
+          "unit": "10lb"
+        },
+        {
+          "store_id": "c902a532-146b-4c20-a03b-06fc9bef57c4",
+          "raw_name": "Daawat Basmati Rice 10lb",
+          "price": 14.99,
+          "unit": "10lb"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Basmati Rice 10lb",
+          "price": 15.49,
+          "unit": "10lb"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "India Gate Basmati 10lb",
+          "price": 15.99,
+          "unit": "10lb"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "India Gate Basmati 10lb",
+          "price": 15.99,
+          "unit": "10lb"
+        },
+        {
+          "store_id": "fec297a6-f6fe-4e44-a351-1ae925c2c856",
+          "raw_name": "Royal Basmati 10lb",
+          "price": 16.49,
+          "unit": "10lb"
+        },
+        {
+          "store_id": "d8aaaf0f-9f46-41a8-9181-aae1a904d16f",
+          "raw_name": "Royal Basmati 10lb",
+          "price": 16.49,
+          "unit": "10lb"
+        },
+        {
+          "store_id": "9e6b20f7-bb58-4232-b2b2-c98f970c15ed",
+          "raw_name": "Basmati Rice 10lb",
+          "price": 16.99,
+          "unit": "10lb"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Premium Basmati 10lb",
+          "price": 17.49,
+          "unit": "10lb"
+        }
+      ]
+    },
+    {
+      "name": "sona masoori rice",
+      "category": "rice",
+      "aliases": [
+        "sona masuri",
+        "sona masoori",
+        "hmt rice",
+        "andhra rice",
+        "south indian rice"
+      ],
+      "unit": "lb",
+      "thumbnail": "🍚",
+      "cheapest_store": "India Metro Hypermarket - Bellevue",
+      "cheapest_price": 11.49,
+      "savings": 3.0,
+      "prices": [
+        {
+          "store_id": "41d5a237-230c-4f19-a474-0fa965c6814a",
+          "raw_name": "Sona Masoori Rice 10lb",
+          "price": 11.49,
+          "unit": "10lb"
+        },
+        {
+          "store_id": "8a1b8d40-c805-4afc-95c3-804e230b14b0",
+          "raw_name": "Sona Masuri 10lb",
+          "price": 11.99,
+          "unit": "10lb"
+        },
+        {
+          "store_id": "c902a532-146b-4c20-a03b-06fc9bef57c4",
+          "raw_name": "Sona Masuri 10lb",
+          "price": 11.99,
+          "unit": "10lb"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Sona Masuri Rice 10lb",
+          "price": 12.49,
+          "unit": "10lb"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Sona Masoori Rice 10lb",
+          "price": 12.99,
+          "unit": "10lb"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Sona Masoori Rice 10lb",
+          "price": 12.99,
+          "unit": "10lb"
+        },
+        {
+          "store_id": "fec297a6-f6fe-4e44-a351-1ae925c2c856",
+          "raw_name": "Sona Masoori 10lb",
+          "price": 13.49,
+          "unit": "10lb"
+        },
+        {
+          "store_id": "d8aaaf0f-9f46-41a8-9181-aae1a904d16f",
+          "raw_name": "Sona Masoori 10lb",
+          "price": 13.49,
+          "unit": "10lb"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Sona Masoori 10lb",
+          "price": 14.49,
+          "unit": "10lb"
+        }
+      ]
+    },
+    {
+      "name": "fish tilapia",
+      "category": "seafood",
+      "aliases": [
+        "tilapia",
+        "tilapia fillet",
+        "fish fillet"
+      ],
+      "unit": "lb",
+      "thumbnail": "🐟",
+      "cheapest_store": "India Metro Hypermarket - Bellevue",
+      "cheapest_price": 4.99,
+      "savings": 1.0,
+      "prices": [
+        {
+          "store_id": "41d5a237-230c-4f19-a474-0fa965c6814a",
+          "raw_name": "Tilapia Fillet",
+          "price": 4.99,
+          "unit": "lb"
+        },
+        {
+          "store_id": "8a1b8d40-c805-4afc-95c3-804e230b14b0",
+          "raw_name": "Tilapia Fresh",
+          "price": 5.49,
+          "unit": "lb"
+        },
+        {
+          "store_id": "c902a532-146b-4c20-a03b-06fc9bef57c4",
+          "raw_name": "Tilapia Fresh",
+          "price": 5.49,
+          "unit": "lb"
+        },
+        {
+          "store_id": "fec297a6-f6fe-4e44-a351-1ae925c2c856",
+          "raw_name": "Fish Tilapia",
+          "price": 5.79,
+          "unit": "lb"
+        },
+        {
+          "store_id": "d8aaaf0f-9f46-41a8-9181-aae1a904d16f",
+          "raw_name": "Fish Tilapia",
+          "price": 5.79,
+          "unit": "lb"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Tilapia Fillet",
+          "price": 5.99,
+          "unit": "lb"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Tilapia Fillet",
+          "price": 5.99,
+          "unit": "lb"
+        }
+      ]
+    },
+    {
+      "name": "shrimp",
+      "category": "seafood",
+      "aliases": [
+        "prawns",
+        "jhinga",
+        "prawn",
+        "jumbo shrimp"
+      ],
+      "unit": "lb",
+      "thumbnail": "🦐",
+      "cheapest_store": "India Metro Hypermarket - Bellevue",
+      "cheapest_price": 7.49,
+      "savings": 1.5,
+      "prices": [
+        {
+          "store_id": "41d5a237-230c-4f19-a474-0fa965c6814a",
+          "raw_name": "Jumbo Prawns",
+          "price": 7.49,
+          "unit": "lb"
+        },
+        {
+          "store_id": "8a1b8d40-c805-4afc-95c3-804e230b14b0",
+          "raw_name": "Prawns",
+          "price": 7.99,
+          "unit": "lb"
+        },
+        {
+          "store_id": "c902a532-146b-4c20-a03b-06fc9bef57c4",
+          "raw_name": "Prawns",
+          "price": 7.99,
+          "unit": "lb"
+        },
+        {
+          "store_id": "fec297a6-f6fe-4e44-a351-1ae925c2c856",
+          "raw_name": "Shrimp",
+          "price": 8.49,
+          "unit": "lb"
+        },
+        {
+          "store_id": "d8aaaf0f-9f46-41a8-9181-aae1a904d16f",
+          "raw_name": "Shrimp",
+          "price": 8.49,
+          "unit": "lb"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Jumbo Shrimp",
+          "price": 8.99,
+          "unit": "lb"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Jumbo Shrimp",
+          "price": 8.99,
+          "unit": "lb"
+        }
+      ]
+    },
+    {
+      "name": "cumin seeds",
+      "category": "spices",
+      "aliases": [
+        "jeera",
+        "zeera",
+        "jeerakam",
+        "jilakara",
+        "cumin whole"
+      ],
+      "unit": "oz",
+      "thumbnail": "🌟",
+      "cheapest_store": "India Metro Hypermarket - Bellevue",
+      "cheapest_price": 3.79,
+      "savings": 1.2,
+      "prices": [
+        {
+          "store_id": "41d5a237-230c-4f19-a474-0fa965c6814a",
+          "raw_name": "Cumin Seeds 200g",
+          "price": 3.79,
+          "unit": "7oz"
+        },
+        {
+          "store_id": "8a1b8d40-c805-4afc-95c3-804e230b14b0",
+          "raw_name": "Jeera Whole 200g",
+          "price": 3.99,
+          "unit": "7oz"
+        },
+        {
+          "store_id": "c902a532-146b-4c20-a03b-06fc9bef57c4",
+          "raw_name": "Jeera Whole 200g",
+          "price": 3.99,
+          "unit": "7oz"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Jeera 200g",
+          "price": 4.29,
+          "unit": "7oz"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Cumin Seeds (Jeera) 200g",
+          "price": 4.49,
+          "unit": "7oz"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Cumin Seeds (Jeera) 200g",
+          "price": 4.49,
+          "unit": "7oz"
+        },
+        {
+          "store_id": "fec297a6-f6fe-4e44-a351-1ae925c2c856",
+          "raw_name": "Cumin Whole 200g",
+          "price": 4.79,
+          "unit": "7oz"
+        },
+        {
+          "store_id": "d8aaaf0f-9f46-41a8-9181-aae1a904d16f",
+          "raw_name": "Cumin Whole 200g",
+          "price": 4.79,
+          "unit": "7oz"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Whole Cumin 200g",
+          "price": 4.99,
+          "unit": "7oz"
+        }
+      ]
+    },
+    {
+      "name": "garam masala",
+      "category": "spices",
+      "aliases": [
+        "garam masala powder",
+        "hot spice mix"
+      ],
+      "unit": "oz",
+      "thumbnail": "🌟",
+      "cheapest_store": "India Metro Hypermarket - Bellevue",
+      "cheapest_price": 3.29,
+      "savings": 1.2,
+      "prices": [
+        {
+          "store_id": "41d5a237-230c-4f19-a474-0fa965c6814a",
+          "raw_name": "Garam Masala Powder 100g",
+          "price": 3.29,
+          "unit": "3.5oz"
+        },
+        {
+          "store_id": "8a1b8d40-c805-4afc-95c3-804e230b14b0",
+          "raw_name": "MDH Garam Masala 100g",
+          "price": 3.49,
+          "unit": "3.5oz"
+        },
+        {
+          "store_id": "c902a532-146b-4c20-a03b-06fc9bef57c4",
+          "raw_name": "MDH Garam Masala 100g",
+          "price": 3.49,
+          "unit": "3.5oz"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Garam Masala 100g",
+          "price": 3.79,
+          "unit": "3.5oz"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Everest Garam Masala 100g",
+          "price": 3.99,
+          "unit": "3.5oz"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Everest Garam Masala 100g",
+          "price": 3.99,
+          "unit": "3.5oz"
+        },
+        {
+          "store_id": "fec297a6-f6fe-4e44-a351-1ae925c2c856",
+          "raw_name": "Garam Masala 100g",
+          "price": 4.29,
+          "unit": "3.5oz"
+        },
+        {
+          "store_id": "d8aaaf0f-9f46-41a8-9181-aae1a904d16f",
+          "raw_name": "Garam Masala 100g",
+          "price": 4.29,
+          "unit": "3.5oz"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Premium Garam Masala 100g",
+          "price": 4.49,
+          "unit": "3.5oz"
+        }
+      ]
+    },
+    {
+      "name": "red chili powder",
+      "category": "spices",
+      "aliases": [
+        "lal mirch",
+        "red chilli powder",
+        "cayenne",
+        "kashmiri chili powder",
+        "deghi mirch"
+      ],
+      "unit": "oz",
+      "thumbnail": "🌶️",
+      "cheapest_store": "India Metro Hypermarket - Bellevue",
+      "cheapest_price": 3.29,
+      "savings": 1.2,
+      "prices": [
+        {
+          "store_id": "41d5a237-230c-4f19-a474-0fa965c6814a",
+          "raw_name": "Red Chilli Powder 200g",
+          "price": 3.29,
+          "unit": "7oz"
+        },
+        {
+          "store_id": "8a1b8d40-c805-4afc-95c3-804e230b14b0",
+          "raw_name": "MDH Lal Mirch 200g",
+          "price": 3.49,
+          "unit": "7oz"
+        },
+        {
+          "store_id": "c902a532-146b-4c20-a03b-06fc9bef57c4",
+          "raw_name": "MDH Lal Mirch 200g",
+          "price": 3.49,
+          "unit": "7oz"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Mirchi Powder 200g",
+          "price": 3.69,
+          "unit": "7oz"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Everest Red Chilli 200g",
+          "price": 3.99,
+          "unit": "7oz"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Everest Red Chilli 200g",
+          "price": 3.99,
+          "unit": "7oz"
+        },
+        {
+          "store_id": "fec297a6-f6fe-4e44-a351-1ae925c2c856",
+          "raw_name": "Red Chili Powder 200g",
+          "price": 4.29,
+          "unit": "7oz"
+        },
+        {
+          "store_id": "d8aaaf0f-9f46-41a8-9181-aae1a904d16f",
+          "raw_name": "Red Chili Powder 200g",
+          "price": 4.29,
+          "unit": "7oz"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Kashmiri Chilli 200g",
+          "price": 4.49,
+          "unit": "7oz"
+        }
+      ]
+    },
+    {
+      "name": "turmeric powder",
+      "category": "spices",
+      "aliases": [
+        "haldi",
+        "turmeric",
+        "manjal",
+        "pasupu",
+        "ground turmeric"
+      ],
+      "unit": "oz",
+      "thumbnail": "🌟",
+      "cheapest_store": "India Metro Hypermarket - Bellevue",
+      "cheapest_price": 2.79,
+      "savings": 1.2,
+      "prices": [
+        {
+          "store_id": "41d5a237-230c-4f19-a474-0fa965c6814a",
+          "raw_name": "Turmeric Powder 200g",
+          "price": 2.79,
+          "unit": "7oz"
+        },
+        {
+          "store_id": "8a1b8d40-c805-4afc-95c3-804e230b14b0",
+          "raw_name": "MDH Haldi 200g",
+          "price": 2.99,
+          "unit": "7oz"
+        },
+        {
+          "store_id": "c902a532-146b-4c20-a03b-06fc9bef57c4",
+          "raw_name": "MDH Haldi 200g",
+          "price": 2.99,
+          "unit": "7oz"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Haldi Powder 200g",
+          "price": 3.29,
+          "unit": "7oz"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Everest Turmeric 200g",
+          "price": 3.49,
+          "unit": "7oz"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Everest Turmeric 200g",
+          "price": 3.49,
+          "unit": "7oz"
+        },
+        {
+          "store_id": "fec297a6-f6fe-4e44-a351-1ae925c2c856",
+          "raw_name": "Turmeric Powder 200g",
+          "price": 3.79,
+          "unit": "7oz"
+        },
+        {
+          "store_id": "d8aaaf0f-9f46-41a8-9181-aae1a904d16f",
+          "raw_name": "Turmeric Powder 200g",
+          "price": 3.79,
+          "unit": "7oz"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Organic Turmeric 200g",
+          "price": 3.99,
+          "unit": "7oz"
+        }
+      ]
+    },
+    {
+      "name": "paan",
+      "category": "sweets",
+      "aliases": [
+        "mayuri paan",
+        "betel leaf",
+        "meetha paan",
+        "sweet paan",
+        "paan sweet",
+        "calcutta paan",
+        "banarasi paan",
+        "maghai paan",
+        "fire paan"
+      ],
+      "unit": "piece",
+      "thumbnail": "🍃",
+      "cheapest_store": "Chaat House - Redmond",
+      "cheapest_price": 2.99,
+      "savings": 1.5,
+      "prices": [
+        {
+          "store_id": "2d4fcad0-1ae1-4479-bfae-2fef897a4188",
+          "raw_name": "Meetha Paan",
+          "price": 2.99,
+          "unit": "piece"
+        },
+        {
+          "store_id": "426646e8-0799-420d-8938-7182e4f355e7",
+          "raw_name": "Sweet Paan",
+          "price": 3.49,
+          "unit": "piece"
+        },
+        {
+          "store_id": "a56f1e8f-ae4a-4aa3-a1e4-7c7e34a35ec0",
+          "raw_name": "Sweet Betel Leaf Paan",
+          "price": 3.79,
+          "unit": "piece"
+        },
+        {
+          "store_id": "46d84673-7d25-4c5e-b0fc-01ee035c4aa7",
+          "raw_name": "Mayuri Special Paan",
+          "price": 3.99,
+          "unit": "piece"
+        },
+        {
+          "store_id": "1cde6ea8-82ce-420e-922b-e42acb97714c",
+          "raw_name": "Mayuri Special Paan",
+          "price": 3.99,
+          "unit": "piece"
+        },
+        {
+          "store_id": "c671918d-8f50-455c-9e02-50f06b2ba767",
+          "raw_name": "Banarasi Paan",
+          "price": 4.49,
+          "unit": "piece"
+        }
+      ]
+    }
+  ],
+  "buffets": [
+    {
+      "name": "Daawat Grill & Bar",
+      "address": "820 Pike St, Seattle, WA 98101",
+      "cuisine_type": "North Indian",
+      "days": "Mon-Sat",
+      "time": "11 AM - 3 PM",
+      "adult_price": 12.99,
+      "weekend_price": 14.99,
+      "child_price": null,
+      "phone": null,
+      "website": "https://daawatgrillbar.com",
+      "rating": 3.9,
+      "notes": "Downtown Seattle. Est. 2014. Classic buffet items.",
+      "lat": 47.6142,
+      "lon": -122.3301,
+      "dist_from_redmond": 16
+    },
+    {
+      "name": "Bengal Tiger",
+      "address": "6509 Roosevelt Way NE, Seattle, WA 98115",
+      "cuisine_type": "Bangladeshi / North Indian",
+      "days": "Daily (exc Tue)",
+      "time": "12 - 3 PM",
+      "adult_price": 13.95,
+      "weekend_price": 15.95,
+      "child_price": null,
+      "phone": null,
+      "website": "https://bengaltigerwa.com",
+      "rating": 4.3,
+      "notes": "Best budget option. Sun dinner buffet 5-9 PM. Closed Tuesdays.",
+      "lat": 47.675,
+      "lon": -122.317,
+      "dist_from_redmond": 13
+    },
+    {
+      "name": "Taste of Hyderabad",
+      "address": "6536 E Lake Sammamish Pkwy NE #107, Redmond, WA",
+      "cuisine_type": "Hyderabadi",
+      "days": "Mon-Sun",
+      "time": "11:30 AM - 2:30 PM",
+      "adult_price": 14.99,
+      "weekend_price": 20.0,
+      "child_price": null,
+      "phone": "(425) 799-0100",
+      "website": "https://tohredmond.com",
+      "rating": 4.3,
+      "notes": "28 varieties incl. fish, goat, chicken. Complimentary chai. Call to confirm weekend.",
+      "lat": 47.6318,
+      "lon": -122.1426,
+      "dist_from_redmond": 4
+    },
+    {
+      "name": "Biryani & Curry King",
+      "address": "105 First Ave S, Seattle, WA 98121",
+      "cuisine_type": "North/South Indian",
+      "days": "Daily (exc Tue)",
+      "time": "11 AM - 2:30 PM",
+      "adult_price": 16.0,
+      "weekend_price": 16.0,
+      "child_price": null,
+      "phone": "(206) 582-1981",
+      "website": "https://biryanicurryking.com",
+      "rating": 3.7,
+      "notes": "Pioneer Square. Vegan & vegetarian options. Chef trained in India.",
+      "lat": 47.6023,
+      "lon": -122.334,
+      "dist_from_redmond": 16
+    },
+    {
+      "name": "India Bistro",
+      "address": "2301 NW Market St, Seattle, WA 98107",
+      "cuisine_type": "North Indian",
+      "days": "Daily",
+      "time": "11:30 AM - 3 PM",
+      "adult_price": 16.5,
+      "weekend_price": 16.5,
+      "child_price": null,
+      "phone": "(206) 783-5080",
+      "website": "https://seattleindiabistro.com",
+      "rating": 4.0,
+      "notes": "Long-running Ballard neighborhood spot. Daily lunch buffet.",
+      "lat": 47.6688,
+      "lon": -122.3854,
+      "dist_from_redmond": 15
+    },
+    {
+      "name": "India Gate Restaurant",
+      "address": "3080 148th Ave SE #102, Bellevue, WA 98007",
+      "cuisine_type": "North Indian (Punjabi)",
+      "days": "Weekdays (wkend unconfirmed)",
+      "time": "11 AM - 2:30 PM",
+      "adult_price": 18.0,
+      "weekend_price": null,
+      "child_price": null,
+      "phone": "(425) 747-1075",
+      "website": "https://indiagatebellevue.com",
+      "rating": 4.0,
+      "notes": "Est. 1993. Weekday lunch buffet. Call to check weekend availability.",
+      "lat": 47.589,
+      "lon": -122.1476,
+      "dist_from_redmond": 7
+    },
+    {
+      "name": "Jewel of India",
+      "address": "4735 University Way NE, Seattle, WA 98105",
+      "cuisine_type": "North Indian",
+      "days": "Fri-Sun",
+      "time": "11 AM - 3 PM",
+      "adult_price": 18.99,
+      "weekend_price": 18.99,
+      "child_price": null,
+      "phone": "(206) 523-5275",
+      "website": "https://jewelofindiawa.com",
+      "rating": 4.1,
+      "notes": "Includes unlimited naan & chai. Can host parties up to 65.",
+      "lat": 47.664,
+      "lon": -122.313,
+      "dist_from_redmond": 12
+    },
+    {
+      "name": "Amulya Indian Cuisine",
+      "address": "2331 140th Ave NE, Bellevue, WA 98005",
+      "cuisine_type": "North Indian",
+      "days": "Daily lunch + Fri-Sat dinner",
+      "time": "11 AM - 2:30 PM",
+      "adult_price": 19.99,
+      "weekend_price": 19.99,
+      "child_price": 10.99,
+      "phone": "(425) 222-2786",
+      "website": "https://amulyaindiancuisine.com",
+      "rating": 4.1,
+      "notes": "Dinner buffet Fri/Sat 5-9:45 PM with extra items. Banquet hall available.",
+      "lat": 47.628,
+      "lon": -122.156,
+      "dist_from_redmond": 5
+    },
+    {
+      "name": "Maharaja Kent",
+      "address": "10120 SE 260th St #121, Kent, WA 98030",
+      "cuisine_type": "North Indian",
+      "days": "Fri-Sun",
+      "time": "11:30 AM - 3 PM",
+      "adult_price": 19.99,
+      "weekend_price": 19.99,
+      "child_price": null,
+      "phone": "(253) 478-3949",
+      "website": "https://maharajaindianrestaurants.com",
+      "rating": 3.8,
+      "notes": "Part of Maharaja chain. Weekend-focused buffet.",
+      "lat": 47.3817,
+      "lon": -122.228,
+      "dist_from_redmond": 22
+    },
+    {
+      "name": "Sitar Indian Cuisine",
+      "address": "12541 116th Ave NE, Kirkland, WA 98034",
+      "cuisine_type": "South Indian",
+      "days": "Sat-Sun",
+      "time": "11 AM - 2:30 PM",
+      "adult_price": 20.0,
+      "weekend_price": 20.0,
+      "child_price": null,
+      "phone": "(425) 305-4560",
+      "website": "https://sitarindiankirkland.com",
+      "rating": 4.2,
+      "notes": "Unlimited South Indian weekend buffet. Call to confirm pricing.",
+      "lat": 47.704,
+      "lon": -122.187,
+      "dist_from_redmond": 6
+    },
+    {
+      "name": "Maharaja Cuisine of India",
+      "address": "131 Front St N, Issaquah, WA 98027",
+      "cuisine_type": "North Indian",
+      "days": "Call to confirm",
+      "time": "Lunch hours",
+      "adult_price": 22.95,
+      "weekend_price": 22.95,
+      "child_price": null,
+      "phone": "(425) 677-8464",
+      "website": "https://maharajaindianrestaurants.com",
+      "rating": 4.0,
+      "notes": "Est. 1989. Part of Maharaja chain (also Kent, West Seattle, U-District).",
+      "lat": 47.5301,
+      "lon": -122.0326,
+      "dist_from_redmond": 10
+    },
+    {
+      "name": "Rasoi Indian Restaurant",
+      "address": "14339 NE 20th St, Bellevue, WA",
+      "cuisine_type": "North Indian / Indo-Chinese",
+      "days": "Sunday only",
+      "time": "11:30 AM - 3:30 PM",
+      "adult_price": 24.99,
+      "weekend_price": 24.99,
+      "child_price": null,
+      "phone": "(425) 679-6476",
+      "website": "https://rasoibellevue.com",
+      "rating": 4.4,
+      "notes": "Premium: 30+ items. 2 soups, 5 veg apps, 3 non-veg apps, biryani, desserts.",
+      "lat": 47.6315,
+      "lon": -122.149,
+      "dist_from_redmond": 5
+    }
+  ],
+  "generated": "2026-03-13"
+}

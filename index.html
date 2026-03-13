@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desi Price Compare — Redmond / Seattle Indian Food & Grocery</title>
+    <meta name="description" content="Compare prices across 21 Indian grocery stores, restaurants, and food spots in Redmond, Bellevue, Kirkland, Issaquah and Seattle. 75+ items: biryani, dosa, curries, groceries, meat, chaat, pizza, buffets.">
+    <style>
+        :root {
+            --orange: #ff6b00; --orange-light: #fff3e6;
+            --green: #2e7d32; --green-light: #e8f5e9;
+            --red: #c62828; --blue: #1565c0; --blue-light: #e3f2fd;
+            --gold: #f9a825; --purple: #6a1b9a; --purple-light: #f3e5f5;
+            --teal: #00897b; --teal-light: #e0f2f1;
+            --gray-50: #fafafa; --gray-100: #f5f5f5; --gray-200: #eee;
+            --gray-300: #e0e0e0; --gray-600: #757575; --gray-900: #212121;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: var(--gray-50); color: var(--gray-900); line-height: 1.6; }
+
+        .header { background: linear-gradient(135deg, var(--orange), #e65100); color: white; padding: 1.2rem; text-align: center; }
+        .header h1 { font-size: 1.6rem; margin-bottom: 0.15rem; }
+        .header p { opacity: 0.9; font-size: 0.82rem; }
+        .stats-bar { display: flex; justify-content: center; gap: 1.5rem; margin-top: 0.4rem; font-size: 0.75rem; opacity: 0.85; }
+        .stats-bar b { font-size: 1rem; }
+
+        .container { max-width: 980px; margin: 0 auto; padding: 0.75rem; }
+
+        /* Search */
+        .search-box { background: white; border-radius: 12px; padding: 1rem; margin: -1.2rem auto 0.75rem; max-width: 640px; box-shadow: 0 4px 16px rgba(0,0,0,0.1); position: relative; z-index: 2; }
+        .search-row { display: flex; gap: 0.5rem; }
+        .search-row input { flex: 1; padding: 0.6rem 0.75rem; border: 2px solid var(--gray-200); border-radius: 8px; font-size: 0.92rem; outline: none; }
+        .search-row input:focus { border-color: var(--orange); }
+        .search-row button { padding: 0.6rem 1rem; background: var(--orange); color: white; border: none; border-radius: 8px; font-size: 0.92rem; cursor: pointer; font-weight: 600; }
+        .chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 0.4rem; }
+        .chip { padding: 2px 8px; background: var(--gray-100); border-radius: 4px; font-size: 0.75rem; cursor: pointer; border: none; color: var(--gray-600); }
+        .chip:hover { background: var(--orange-light); color: var(--orange); }
+        .loc-bar { display: flex; align-items: center; gap: 0.4rem; margin-top: 0.4rem; padding: 0.3rem 0.5rem; background: var(--blue-light); border-radius: 6px; font-size: 0.75rem; }
+        .loc-bar.on { background: var(--green-light); color: var(--green); }
+        .loc-bar span { flex: 1; }
+        .loc-btn { padding: 0.2rem 0.5rem; background: var(--blue); color: white; border: none; border-radius: 4px; font-size: 0.72rem; cursor: pointer; font-weight: 600; }
+
+        /* Top-level navigation sections */
+        .nav-sections { display: flex; gap: 4px; margin-bottom: 0.75rem; overflow-x: auto; padding-bottom: 2px; }
+        .nav-sec { padding: 0.5rem 0.8rem; border: 2px solid var(--gray-200); border-radius: 10px; font-size: 0.82rem; cursor: pointer; background: white; font-weight: 600; white-space: nowrap; text-align: center; min-width: 80px; }
+        .nav-sec.active { border-color: var(--orange); background: var(--orange-light); color: var(--orange); }
+        .nav-sec .nav-emoji { display: block; font-size: 1.3rem; }
+        .nav-sec .nav-count { font-size: 0.65rem; color: var(--gray-600); font-weight: 400; }
+
+        /* Sub-category pills */
+        .sub-cats { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 0.6rem; }
+        .sub-cat { padding: 3px 10px; border: 1px solid var(--gray-300); border-radius: 16px; font-size: 0.75rem; cursor: pointer; background: white; }
+        .sub-cat.active { background: var(--orange); color: white; border-color: var(--orange); }
+
+        /* Recommendation & price range banner */
+        .rec { background: linear-gradient(135deg, #e8f5e9, #c8e6c9); border: 2px solid var(--green); border-radius: 10px; padding: 0.8rem; margin-bottom: 0.75rem; }
+        .rec h3 { color: var(--green); font-size: 0.95rem; margin-bottom: 0.4rem; }
+        .rec-row { display: flex; gap: 0.8rem; flex-wrap: wrap; align-items: center; }
+        .rec-name { font-size: 1rem; font-weight: 700; flex: 1; }
+        .rec-stat { text-align: center; }
+        .rec-stat b { display: block; font-size: 1.05rem; }
+        .rec-stat small { font-size: 0.68rem; color: var(--gray-600); }
+        .rec-quote { margin-top: 0.4rem; font-style: italic; font-size: 0.78rem; color: var(--gray-600); border-left: 3px solid var(--green); padding-left: 0.5rem; }
+
+        .range-banner { background: var(--blue-light); border-radius: 8px; padding: 0.5rem 0.8rem; margin-bottom: 0.6rem; font-size: 0.82rem; display: flex; justify-content: space-between; align-items: center; }
+        .range-banner .low { color: var(--green); font-weight: 700; }
+        .range-banner .high { color: var(--red); font-weight: 600; }
+        .range-banner .mid { color: var(--gray-600); }
+
+        /* Product grid */
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 6px; }
+        .gcard { background: white; border: 1px solid var(--gray-200); border-radius: 8px; padding: 0.6rem; display: flex; justify-content: space-between; align-items: center; cursor: pointer; color: inherit; text-decoration: none; }
+        .gcard:hover { border-color: var(--orange); box-shadow: 0 2px 6px rgba(0,0,0,0.08); }
+        .gcard .left { display: flex; align-items: center; gap: 0.5rem; }
+        .gcard .thumb { font-size: 1.4rem; }
+        .gcard .pn { font-weight: 600; text-transform: capitalize; font-size: 0.85rem; }
+        .gcard .cat-label { font-size: 0.68rem; color: var(--gray-600); }
+        .gcard .price-range { font-size: 0.72rem; color: var(--teal); font-weight: 500; }
+        .gcard .ri { text-align: right; }
+        .gcard .ri .st { font-size: 0.72rem; color: var(--green); font-weight: 600; }
+        .gcard .ri .pr { font-weight: 700; font-size: 0.95rem; }
+        .gcard .ri .sv { font-size: 0.68rem; color: var(--gray-600); }
+        .gcard .veg-badge { display: inline-block; width: 12px; height: 12px; border: 1.5px solid; border-radius: 2px; vertical-align: middle; margin-right: 3px; }
+        .gcard .veg-badge.v { border-color: var(--green); background: var(--green); }
+        .gcard .veg-badge.nv { border-color: var(--red); background: var(--red); }
+
+        /* Price comparison detail */
+        .section { background: white; border-radius: 10px; padding: 1rem; margin-bottom: 0.75rem; box-shadow: 0 1px 6px rgba(0,0,0,0.05); }
+        .result-title { font-size: 1.15rem; font-weight: 700; text-transform: capitalize; margin-bottom: 0.1rem; }
+        .result-aliases { font-size: 0.75rem; color: var(--gray-600); margin-bottom: 0.5rem; }
+        .winner { background: var(--green-light); border-left: 4px solid var(--green); border-radius: 4px; padding: 0.5rem 0.7rem; margin-bottom: 0.6rem; display: flex; justify-content: space-between; align-items: center; font-size: 0.85rem; }
+        .winner .name { font-weight: 700; color: var(--green); }
+        .save-badge { background: var(--green); color: white; padding: 2px 8px; border-radius: 12px; font-size: 0.72rem; font-weight: 600; }
+
+        .card-list { display: flex; flex-direction: column; gap: 5px; }
+        .pcard { display: grid; grid-template-columns: 1fr 85px 45px; gap: 5px; align-items: center; padding: 0.5rem 0.7rem; border: 1px solid var(--gray-200); border-radius: 8px; background: white; }
+        .pcard.best { border: 2px solid var(--green); background: var(--green-light); }
+        .pcard .sname { font-weight: 600; font-size: 0.82rem; }
+        .pcard .raw { font-size: 0.7rem; color: var(--gray-600); }
+        .pcard .meta { display: flex; gap: 0.4rem; align-items: center; margin-top: 2px; font-size: 0.7rem; color: var(--gray-600); }
+        .pcard .amt { text-align: right; font-size: 1.15rem; font-weight: 800; }
+        .pcard.best .amt { color: var(--green); }
+        .pcard .unit { font-size: 0.68rem; color: var(--gray-600); text-align: right; }
+        .pcard .bar { height: 5px; border-radius: 3px; background: var(--orange); }
+        .pcard.best .bar { background: var(--green); }
+        .badge { display: inline-block; padding: 1px 5px; border-radius: 3px; font-size: 0.6rem; font-weight: 700; text-transform: uppercase; }
+        .badge-g { background: var(--green); color: white; }
+        .badge-r { background: #ffebee; color: var(--red); }
+
+        .stars { color: var(--gold); font-size: 0.78rem; }
+        .star-e { color: var(--gray-300); }
+        .dist { background: var(--blue-light); padding: 1px 5px; border-radius: 3px; font-size: 0.7rem; color: var(--blue); font-weight: 600; }
+
+        /* Store cards */
+        .sgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 6px; }
+        .scard { background: white; border: 1px solid var(--gray-200); border-radius: 8px; padding: 0.7rem; }
+        .scard h4 { font-size: 0.85rem; }
+        .scard .addr { font-size: 0.72rem; color: var(--gray-600); }
+        .scard .smeta { display: flex; justify-content: space-between; align-items: center; margin-top: 0.25rem; }
+        .scard .snippet { margin-top: 0.3rem; font-size: 0.72rem; color: var(--gray-600); font-style: italic; border-left: 3px solid var(--gray-200); padding-left: 0.4rem; }
+        .scard .links { margin-top: 0.25rem; font-size: 0.72rem; }
+        .scard .links a { color: var(--blue); }
+
+        /* Buffet section */
+        .buffet-card { background: white; border: 1px solid var(--gray-200); border-radius: 8px; padding: 0.8rem; }
+        .buffet-card h4 { font-size: 0.9rem; color: var(--purple); }
+        .buffet-card .bf-price { font-size: 1.2rem; font-weight: 800; color: var(--green); }
+        .buffet-card .bf-detail { font-size: 0.75rem; color: var(--gray-600); }
+        .buffet-card .bf-type { display: inline-block; padding: 1px 6px; border-radius: 3px; font-size: 0.65rem; font-weight: 600; background: var(--purple-light); color: var(--purple); }
+
+        /* Price slider filter */
+        .filter-bar { background: white; border-radius: 10px; padding: 0.7rem 1rem; margin-bottom: 0.6rem; box-shadow: 0 1px 6px rgba(0,0,0,0.05); }
+        .filter-row { display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap; }
+        .filter-label { font-size: 0.78rem; font-weight: 600; color: var(--gray-600); white-space: nowrap; }
+        .slider-wrap { flex: 1; min-width: 180px; position: relative; }
+        .slider-track { position: relative; height: 32px; display: flex; align-items: center; }
+        .slider-track input[type="range"] { position: absolute; width: 100%; height: 6px; -webkit-appearance: none; appearance: none; background: transparent; pointer-events: none; }
+        .slider-track input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; height: 18px; width: 18px; border-radius: 50%; background: var(--orange); cursor: pointer; pointer-events: all; border: 2px solid white; box-shadow: 0 1px 4px rgba(0,0,0,0.3); }
+        .slider-track input[type="range"]::-moz-range-thumb { height: 18px; width: 18px; border-radius: 50%; background: var(--orange); cursor: pointer; pointer-events: all; border: 2px solid white; box-shadow: 0 1px 4px rgba(0,0,0,0.3); }
+        .slider-bg { position: absolute; width: 100%; height: 6px; border-radius: 3px; background: var(--gray-200); }
+        .slider-fill { position: absolute; height: 6px; border-radius: 3px; background: linear-gradient(90deg, var(--green), var(--orange)); }
+        .price-display { display: flex; justify-content: space-between; font-size: 0.72rem; color: var(--gray-600); margin-top: 2px; }
+        .price-val { font-weight: 700; color: var(--orange); font-size: 0.85rem; background: var(--orange-light); padding: 1px 8px; border-radius: 12px; }
+
+        /* Sort controls */
+        .sort-controls { display: flex; gap: 4px; }
+        .sort-btn { padding: 3px 10px; border: 1px solid var(--gray-300); border-radius: 16px; font-size: 0.75rem; cursor: pointer; background: white; font-weight: 500; }
+        .sort-btn.active { background: var(--purple); color: white; border-color: var(--purple); }
+
+        /* Buffet card enhancements */
+        .buffet-card .bf-prices { display: flex; gap: 0.75rem; margin-top: 0.3rem; }
+        .buffet-card .bf-price-item { text-align: center; }
+        .buffet-card .bf-price-item .amount { font-size: 1.1rem; font-weight: 800; }
+        .buffet-card .bf-price-item .label { font-size: 0.62rem; color: var(--gray-600); text-transform: uppercase; }
+        .buffet-card .bf-price-item.adult .amount { color: var(--green); }
+        .buffet-card .bf-price-item.weekend .amount { color: var(--orange); }
+        .buffet-card .bf-price-item.child .amount { color: var(--blue); }
+        .buffet-card .bf-dist { display: inline-block; padding: 1px 6px; border-radius: 3px; font-size: 0.65rem; font-weight: 600; background: var(--blue-light); color: var(--blue); }
+
+        .hidden { display: none; }
+        .footer { margin-top: 1rem; text-align: center; color: var(--gray-600); font-size: 0.7rem; }
+        @media (max-width: 600px) {
+            .search-row { flex-direction: column; }
+            .pcard { grid-template-columns: 1fr 65px 35px; }
+            .header h1 { font-size: 1.3rem; }
+            .nav-sec { min-width: 65px; padding: 0.4rem 0.5rem; font-size: 0.75rem; }
+            .grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Desi Price Compare</h1>
+        <p>Indian Grocery, Food & Restaurant Prices — Redmond, Bellevue, Kirkland & Seattle</p>
+        <div class="stats-bar">
+            <span><b id="storeCount">21</b> Stores</span>
+            <span><b id="productCount">75</b> Items</span>
+            <span><b id="catCount">0</b> Categories</span>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="search-box">
+            <div class="search-row">
+                <input type="text" id="q" placeholder="Search — 'pyaz', 'biryani', 'pani puri', 'tandoori', 'pizza'..." autofocus>
+                <button onclick="doSearch()">Compare</button>
+            </div>
+            <div class="chips" id="chips"></div>
+            <div class="loc-bar" id="locBar">
+                <span id="locStatus">Enable location for distance & smart recommendations</span>
+                <button class="loc-btn" id="locBtn" onclick="getLocation()">Allow Location</button>
+            </div>
+        </div>
+
+        <div id="navSections" class="nav-sections"></div>
+        <div id="subCats" class="sub-cats"></div>
+        <div id="rangeBanner" class="range-banner hidden"></div>
+
+        <div id="filterBar" class="filter-bar hidden">
+            <div class="filter-row">
+                <span class="filter-label">💰 Price:</span>
+                <span class="price-val" id="priceMinLabel">$0</span>
+                <div class="slider-wrap">
+                    <div class="slider-track">
+                        <div class="slider-bg"></div>
+                        <div class="slider-fill" id="sliderFill"></div>
+                        <input type="range" id="priceMin" min="0" max="100" value="0" oninput="onSliderChange()">
+                        <input type="range" id="priceMax" min="0" max="100" value="100" oninput="onSliderChange()">
+                    </div>
+                </div>
+                <span class="price-val" id="priceMaxLabel">$100</span>
+                <span class="filter-label" id="filterCount"></span>
+            </div>
+            <div class="filter-row" id="sortRow" style="margin-top:0.4rem">
+                <span class="filter-label">Sort:</span>
+                <div class="sort-controls" id="sortControls">
+                    <button class="sort-btn active" onclick="setSort('price',this)">💲 Price</button>
+                    <button class="sort-btn" onclick="setSort('rating',this)">⭐ Rating</button>
+                    <button class="sort-btn" onclick="setSort('distance',this)">📍 Distance</button>
+                    <button class="sort-btn" onclick="setSort('name',this)">🔤 Name</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="recSection" class="hidden"></div>
+        <div id="resultSection" class="hidden"></div>
+
+        <div id="homeSection">
+            <div id="dealsGrid" class="grid"></div>
+            <div id="storesGrid" class="sgrid hidden"></div>
+            <div id="buffetGrid" class="sgrid hidden"></div>
+        </div>
+
+        <div class="footer">
+            <p>21 stores & restaurants across Redmond, Bellevue, Kirkland, Issaquah & Seattle</p>
+            <p>Prices are approximate (March 2026). Ratings based on community feedback.</p>
+        </div>
+    </div>
+
+    <script>
+    let DATA = { stores: [], products: [], buffets: [] };
+    let userLat = null, userLon = null;
+    let activeSection = 'all';
+    let activeSubCat = 'all';
+    let activeSort = 'price';
+    let sliderMin = 0, sliderMax = 100;
+    let sliderAbsMin = 0, sliderAbsMax = 100;
+
+    // Section definitions — intelligent groupings
+    const SECTIONS = [
+        { id: 'all', emoji: '🏠', label: 'All', cats: null },
+        { id: 'grocery', emoji: '🛒', label: 'Grocery', cats: ['produce','rice','lentils_dals','spices','flour_atta','cooking_oil','dairy','snacks'] },
+        { id: 'biryani', emoji: '🍛', label: 'Biryani', cats: ['biryani'] },
+        { id: 'dosa', emoji: '🥞', label: 'Dosa & South Indian', cats: ['dosa_south_indian'] },
+        { id: 'curries', emoji: '🍲', label: 'Curries & Pizza', cats: ['curries'] },
+        { id: 'chaat', emoji: '🥟', label: 'Chaat & Starters', cats: ['chaat_appetizers'] },
+        { id: 'meat', emoji: '🥩', label: 'Meat & Seafood', cats: ['meat_poultry','meat_goat_lamb','seafood'] },
+        { id: 'drinks', emoji: '🥤', label: 'Drinks', cats: ['beverages'] },
+        { id: 'naan', emoji: '🫓', label: 'Naan & Bread', cats: ['bread_naan'] },
+        { id: 'sweets', emoji: '🍬', label: 'Paan', cats: ['sweets'] },
+        { id: 'buffet', emoji: '🍽️', label: 'Buffet', cats: ['buffet'] },
+        { id: 'stores', emoji: '📍', label: 'Stores', cats: [] },
+    ];
+
+    const CAT_LABELS = {
+        produce: '🥬 Produce', spices: '🌶️ Spices', lentils_dals: '🫘 Dals',
+        rice: '🍚 Rice', flour_atta: '🌾 Flour', dairy: '🧀 Dairy',
+        cooking_oil: '🫒 Oil & Ghee', snacks: '🍿 Snacks',
+        biryani: '🍛 Biryani', dosa_south_indian: '🥞 Dosa',
+        curries: '🍲 Curries', bread_naan: '🫓 Naan',
+        chaat_appetizers: '🥟 Chaat & Starters',
+        meat_poultry: '🍗 Chicken', meat_goat_lamb: '🐐 Goat & Lamb',
+        seafood: '🐟 Seafood', beverages: '🥤 Drinks',
+        sweets: '🍬 Paan & Sweets', buffet: '🍽️ Buffet',
+    };
+    function catLabel(c) { return CAT_LABELS[c] || c; }
+
+    async function init() {
+        try {
+            const resp = await fetch('data.json');
+            DATA = await resp.json();
+        } catch (e) { console.error('Failed to load data.json', e); }
+
+        document.getElementById('storeCount').textContent = DATA.stores.length;
+        document.getElementById('productCount').textContent = DATA.products.length;
+        const cats = new Set(DATA.products.map(p => p.category));
+        document.getElementById('catCount').textContent = cats.size;
+
+        buildChips();
+        buildNavSections();
+        initSlider('products');
+        buildDeals();
+        buildStores();
+        document.getElementById('q').addEventListener('keydown', e => { if (e.key === 'Enter') doSearch(); });
+    }
+
+    // ── Helpers ────────────────────────────────────────────────────────────
+    function storeById(id) { return DATA.stores.find(s => s.id === id) || {}; }
+    function haversine(lat1,lon1,lat2,lon2) {
+        const R=3959, dLat=((lat2-lat1)*Math.PI)/180, dLon=((lon2-lon1)*Math.PI)/180;
+        const a=Math.sin(dLat/2)**2+Math.cos(lat1*Math.PI/180)*Math.cos(lat2*Math.PI/180)*Math.sin(dLon/2)**2;
+        return Math.round(R*2*Math.asin(Math.sqrt(a))*10)/10;
+    }
+    function starsHtml(rating) {
+        let s = '';
+        for (let i=0;i<5;i++) s += `<span class="${i<Math.round(rating)?'stars':'star-e'}">&#9733;</span>`;
+        return s;
+    }
+    function distHtml(store) {
+        if (!userLat||!store.lat) return '';
+        return `<span class="dist">${haversine(userLat,userLon,store.lat,store.lon)} mi</span>`;
+    }
+    function vegBadge(p) {
+        // Determine veg/non-veg from category
+        const nvCats = ['meat_poultry','meat_goat_lamb','seafood'];
+        const ambiguous = ['biryani','curries','chaat_appetizers'];
+        if (nvCats.includes(p.category)) return '<span class="veg-badge nv" title="Non-Veg"></span>';
+        const name = p.name.toLowerCase();
+        if (/chicken|goat|lamb|mutton|meat|fish|shrimp|prawn|seekh|keema/.test(name)) return '<span class="veg-badge nv" title="Non-Veg"></span>';
+        if (/paneer|veg|gobi|aloo|dal|palak|chole|paan|lassi|chai|mango/.test(name)) return '<span class="veg-badge v" title="Veg"></span>';
+        if (['produce','rice','lentils_dals','spices','flour_atta','cooking_oil','dairy','snacks','beverages','sweets'].includes(p.category)) return '<span class="veg-badge v" title="Veg"></span>';
+        return '';
+    }
+
+    // ── Fuzzy matching ──────────────────────────────────────────────────
+    function normalize(s) { return s.toLowerCase().replace(/[^a-z0-9 ]/g,'').replace(/\s+/g,' ').trim(); }
+    function findProduct(query) {
+        const q = normalize(query);
+        let p = DATA.products.find(p => normalize(p.name) === q);
+        if (p) return p;
+        p = DATA.products.find(p => p.aliases.some(a => normalize(a) === q));
+        if (p) return p;
+        p = DATA.products.find(p => {
+            const names = [p.name, ...p.aliases];
+            return names.some(n => normalize(n).includes(q) || q.includes(normalize(n)));
+        });
+        if (p) return p;
+        let best = null, bestScore = 0;
+        for (const prod of DATA.products) {
+            for (const n of [prod.name, ...prod.aliases]) {
+                const score = similarity(q, normalize(n));
+                if (score > bestScore) { bestScore = score; best = prod; }
+            }
+        }
+        return bestScore >= 0.6 ? best : null;
+    }
+    function similarity(a, b) {
+        if (a===b) return 1;
+        const longer = a.length > b.length ? a : b, shorter = a.length > b.length ? b : a;
+        if (longer.length === 0) return 1;
+        let matches = 0;
+        for (let i=0;i<shorter.length;i++) if (longer.includes(shorter[i])) matches++;
+        return matches / longer.length;
+    }
+    function searchProducts(query) {
+        const q = normalize(query);
+        return DATA.products.filter(p => {
+            const names = [p.name, ...p.aliases];
+            return names.some(n => normalize(n).includes(q) || q.includes(normalize(n)));
+        }).slice(0, 10);
+    }
+
+    // ── Build Navigation ────────────────────────────────────────────────
+    function buildChips() {
+        const samples = ['onion','biryani','butter chicken','masala dosa','pani puri','tandoori chicken','goat meat','paneer tikka pizza','mango lassi','chicken 65','paan','basmati rice'];
+        document.getElementById('chips').innerHTML = samples.map(s =>
+            `<button class="chip" onclick="document.getElementById('q').value='${s}';doSearch()">${s}</button>`
+        ).join('');
+    }
+
+    function buildNavSections() {
+        let html = '';
+        for (const sec of SECTIONS) {
+            let count = 0;
+            if (sec.id === 'stores') count = DATA.stores.length;
+            else if (sec.id === 'buffet') count = (DATA.buffets||[]).length;
+            else if (sec.cats === null) count = DATA.products.length;
+            else count = DATA.products.filter(p => sec.cats.includes(p.category)).length;
+            if (count === 0 && sec.id !== 'buffet') continue;
+            html += `<div class="nav-sec ${sec.id==='all'?'active':''}" onclick="switchSection('${sec.id}',this)">
+                <span class="nav-emoji">${sec.emoji}</span>
+                ${sec.label}
+                <span class="nav-count">${count}</span>
+            </div>`;
+        }
+        document.getElementById('navSections').innerHTML = html;
+    }
+
+    function switchSection(secId, el) {
+        activeSection = secId;
+        activeSubCat = 'all';
+        activeSort = 'price';
+        document.querySelectorAll('.nav-sec').forEach(n => n.classList.remove('active'));
+        el.classList.add('active');
+
+        // Clear search state
+        document.getElementById('q').value = '';
+        document.getElementById('resultSection').classList.add('hidden');
+        document.getElementById('recSection').classList.add('hidden');
+        document.getElementById('homeSection').classList.remove('hidden');
+
+        if (secId === 'stores') {
+            document.getElementById('dealsGrid').classList.add('hidden');
+            document.getElementById('storesGrid').classList.remove('hidden');
+            document.getElementById('buffetGrid').classList.add('hidden');
+            document.getElementById('subCats').innerHTML = '';
+            document.getElementById('rangeBanner').classList.add('hidden');
+            document.getElementById('filterBar').classList.add('hidden');
+            buildStores();
+            return;
+        }
+        if (secId === 'buffet') {
+            document.getElementById('dealsGrid').classList.add('hidden');
+            document.getElementById('storesGrid').classList.add('hidden');
+            document.getElementById('buffetGrid').classList.remove('hidden');
+            document.getElementById('subCats').innerHTML = '';
+            document.getElementById('rangeBanner').classList.add('hidden');
+            initSlider('buffet');
+            buildBuffets();
+            return;
+        }
+
+        document.getElementById('dealsGrid').classList.remove('hidden');
+        document.getElementById('storesGrid').classList.add('hidden');
+        document.getElementById('buffetGrid').classList.add('hidden');
+        buildSubCats();
+        initSlider('products');
+        buildDeals();
+    }
+
+    // ── Price Slider ─────────────────────────────────────────────────────
+    function initSlider(mode) {
+        const filterBar = document.getElementById('filterBar');
+        filterBar.classList.remove('hidden');
+
+        let prices = [];
+        if (mode === 'buffet') {
+            const buffets = DATA.buffets || [];
+            prices = buffets.map(b => b.adult_price).filter(Boolean);
+        } else {
+            const items = getFilteredProducts();
+            prices = items.map(p => p.cheapest_price).filter(Boolean);
+        }
+
+        if (prices.length < 2) { filterBar.classList.add('hidden'); return; }
+
+        sliderAbsMin = Math.floor(Math.min(...prices));
+        sliderAbsMax = Math.ceil(Math.max(...prices));
+        sliderMin = sliderAbsMin;
+        sliderMax = sliderAbsMax;
+
+        const minEl = document.getElementById('priceMin');
+        const maxEl = document.getElementById('priceMax');
+        minEl.min = sliderAbsMin; minEl.max = sliderAbsMax; minEl.value = sliderAbsMin;
+        maxEl.min = sliderAbsMin; maxEl.max = sliderAbsMax; maxEl.value = sliderAbsMax;
+
+        // Reset sort buttons
+        document.querySelectorAll('.sort-btn').forEach(b => b.classList.remove('active'));
+        document.querySelector('.sort-btn')?.classList.add('active');
+        activeSort = 'price';
+
+        updateSliderUI();
+    }
+
+    function onSliderChange() {
+        let minVal = parseInt(document.getElementById('priceMin').value);
+        let maxVal = parseInt(document.getElementById('priceMax').value);
+
+        // Prevent crossover
+        if (minVal > maxVal) {
+            const tmp = minVal; minVal = maxVal; maxVal = tmp;
+            document.getElementById('priceMin').value = minVal;
+            document.getElementById('priceMax').value = maxVal;
+        }
+
+        sliderMin = minVal;
+        sliderMax = maxVal;
+        updateSliderUI();
+
+        if (activeSection === 'buffet') buildBuffets();
+        else buildDeals();
+    }
+
+    function updateSliderUI() {
+        document.getElementById('priceMinLabel').textContent = `$${sliderMin}`;
+        document.getElementById('priceMaxLabel').textContent = `$${sliderMax}`;
+        const range = sliderAbsMax - sliderAbsMin || 1;
+        const left = ((sliderMin - sliderAbsMin) / range) * 100;
+        const right = ((sliderMax - sliderAbsMin) / range) * 100;
+        document.getElementById('sliderFill').style.left = left + '%';
+        document.getElementById('sliderFill').style.width = (right - left) + '%';
+    }
+
+    function setSort(sort, el) {
+        activeSort = sort;
+        document.querySelectorAll('.sort-btn').forEach(b => b.classList.remove('active'));
+        el.classList.add('active');
+        if (activeSection === 'buffet') buildBuffets();
+        else buildDeals();
+    }
+
+    function sortItems(items) {
+        const sorted = [...items];
+        switch (activeSort) {
+            case 'price': sorted.sort((a,b) => (a.cheapest_price||999) - (b.cheapest_price||999)); break;
+            case 'rating':
+                sorted.sort((a,b) => {
+                    const rA = Math.max(...(a.prices||[]).map(p => storeById(p.store_id).rating||0));
+                    const rB = Math.max(...(b.prices||[]).map(p => storeById(p.store_id).rating||0));
+                    return rB - rA;
+                }); break;
+            case 'distance':
+                if (userLat) sorted.sort((a,b) => {
+                    const dA = Math.min(...(a.prices||[]).map(p => { const s=storeById(p.store_id); return s.lat?haversine(userLat,userLon,s.lat,s.lon):999; }));
+                    const dB = Math.min(...(b.prices||[]).map(p => { const s=storeById(p.store_id); return s.lat?haversine(userLat,userLon,s.lat,s.lon):999; }));
+                    return dA - dB;
+                }); break;
+            case 'name': sorted.sort((a,b) => a.name.localeCompare(b.name)); break;
+        }
+        return sorted;
+    }
+
+    function buildSubCats() {
+        const sec = SECTIONS.find(s => s.id === activeSection);
+        if (!sec || !sec.cats || sec.cats.length <= 1) {
+            document.getElementById('subCats').innerHTML = '';
+            return;
+        }
+        const items = getFilteredProducts();
+        const cats = {};
+        items.forEach(p => { cats[p.category] = (cats[p.category]||0)+1; });
+
+        let html = `<div class="sub-cat active" onclick="filterSubCat('all',this)">All (${items.length})</div>`;
+        for (const [cat, count] of Object.entries(cats).sort((a,b)=>b[1]-a[1])) {
+            html += `<div class="sub-cat" onclick="filterSubCat('${cat}',this)">${catLabel(cat)} (${count})</div>`;
+        }
+        document.getElementById('subCats').innerHTML = html;
+    }
+
+    function filterSubCat(cat, el) {
+        activeSubCat = cat;
+        document.querySelectorAll('.sub-cat').forEach(s => s.classList.remove('active'));
+        el.classList.add('active');
+        initSlider('products');
+        buildDeals();
+    }
+
+    function getFilteredProducts() {
+        const sec = SECTIONS.find(s => s.id === activeSection);
+        if (!sec || sec.cats === null) return DATA.products;
+        return DATA.products.filter(p => sec.cats.includes(p.category));
+    }
+
+    function buildDeals() {
+        let items = getFilteredProducts();
+        if (activeSubCat !== 'all') items = items.filter(p => p.category === activeSubCat);
+
+        // Apply price slider filter
+        items = items.filter(p => {
+            const price = p.cheapest_price || 0;
+            return price >= sliderMin && price <= sliderMax;
+        });
+
+        // Apply sort
+        items = sortItems(items);
+
+        // Update filter count
+        const countEl = document.getElementById('filterCount');
+        if (countEl) countEl.textContent = `${items.length} items`;
+
+        // Show price range banner
+        if (items.length > 0) {
+            const prices = items.map(p => p.cheapest_price).filter(Boolean).sort((a,b)=>a-b);
+            const maxPrices = items.map(p => {
+                const pp = p.prices;
+                return pp.length ? pp[pp.length-1].price : 0;
+            }).filter(Boolean).sort((a,b)=>a-b);
+            if (prices.length > 1) {
+                document.getElementById('rangeBanner').innerHTML = `
+                    <span class="low">From $${prices[0].toFixed(2)}</span>
+                    <span class="mid">${items.length} items across ${DATA.stores.length} stores</span>
+                    <span class="high">Up to $${maxPrices[maxPrices.length-1].toFixed(2)}</span>`;
+                document.getElementById('rangeBanner').classList.remove('hidden');
+            } else {
+                document.getElementById('rangeBanner').classList.add('hidden');
+            }
+        }
+
+        document.getElementById('dealsGrid').innerHTML = items.map(p => {
+            const maxPrice = p.prices.length > 1 ? p.prices[p.prices.length-1].price : null;
+            const rangeText = maxPrice && maxPrice !== p.cheapest_price
+                ? `$${p.cheapest_price.toFixed(2)} – $${maxPrice.toFixed(2)}`
+                : '';
+            return `
+            <div class="gcard" onclick="document.getElementById('q').value='${p.name}';doSearch()">
+                <div class="left">
+                    <span class="thumb">${p.thumbnail||''}</span>
+                    <div>
+                        <div class="pn">${vegBadge(p)}${p.name}</div>
+                        <div class="cat-label">${catLabel(p.category)}</div>
+                        ${rangeText ? `<div class="price-range">${rangeText} / ${p.unit}</div>` : ''}
+                    </div>
+                </div>
+                <div class="ri">
+                    <div class="st">${p.cheapest_store?.split(' - ')[0] || ''}</div>
+                    <div class="pr">$${p.cheapest_price?.toFixed(2)}</div>
+                    ${p.savings > 0 ? `<div class="sv">Save $${p.savings.toFixed(2)}</div>` : `<div class="sv">${p.prices.length} stores</div>`}
+                </div>
+            </div>`;
+        }).join('');
+    }
+
+    function buildStores() {
+        const stores = [...DATA.stores];
+        if (userLat) stores.sort((a,b) => haversine(userLat,userLon,a.lat,a.lon) - haversine(userLat,userLon,b.lat,b.lon));
+        else stores.sort((a,b) => (b.rating||0) - (a.rating||0));
+
+        document.getElementById('storesGrid').innerHTML = stores.map(s => `
+            <div class="scard">
+                <h4>${s.name}</h4>
+                <div class="addr">${s.address}</div>
+                <div class="smeta">
+                    <div>${s.rating ? starsHtml(s.rating)+` ${s.rating} (${s.reviews})` : ''}</div>
+                    <div>${distHtml(s)}</div>
+                </div>
+                ${s.comment ? `<div class="snippet">"${s.comment.slice(0,120)}${s.comment.length>120?'...':''}"</div>` : ''}
+                <div class="links">
+                    ${s.phone||''} ${s.website?`· <a href="${s.website}" target="_blank">Website</a>`:''}
+                    ${s.online?` · <span style="color:var(--green);font-weight:600">Online</span>`:''}
+                </div>
+            </div>
+        `).join('');
+    }
+
+    function buildBuffets() {
+        let buffets = [...(DATA.buffets || [])];
+        if (buffets.length === 0) {
+            document.getElementById('buffetGrid').innerHTML = `
+                <div class="section" style="grid-column:1/-1;text-align:center;padding:2rem">
+                    <h3 style="color:var(--purple)">🍽️ Weekend Buffet Guide Coming Soon</h3>
+                    <p style="color:var(--gray-600);margin-top:0.5rem">We're researching Indian restaurant buffets across Redmond, Bellevue, Kirkland, Issaquah & Seattle (45 mi radius). Check back for prices and schedules!</p>
+                </div>`;
+            return;
+        }
+
+        // Apply price slider filter
+        buffets = buffets.filter(b => b.adult_price >= sliderMin && b.adult_price <= sliderMax);
+
+        // Apply sort
+        switch (activeSort) {
+            case 'price': buffets.sort((a,b) => a.adult_price - b.adult_price); break;
+            case 'rating': buffets.sort((a,b) => (b.rating||0) - (a.rating||0)); break;
+            case 'distance':
+                if (userLat) buffets.sort((a,b) => {
+                    const dA = a.lat ? haversine(userLat,userLon,a.lat,a.lon) : 999;
+                    const dB = b.lat ? haversine(userLat,userLon,b.lat,b.lon) : 999;
+                    return dA - dB;
+                }); break;
+            case 'name': buffets.sort((a,b) => a.name.localeCompare(b.name)); break;
+        }
+
+        // Update filter count
+        const countEl = document.getElementById('filterCount');
+        if (countEl) countEl.textContent = `${buffets.length} buffets`;
+
+        document.getElementById('buffetGrid').innerHTML = buffets.map(b => {
+            const dist = (userLat && b.lat) ? haversine(userLat,userLon,b.lat,b.lon) : (b.dist_from_redmond || null);
+            return `
+            <div class="buffet-card">
+                <div style="display:flex;justify-content:space-between;align-items:start">
+                    <h4>${b.name}</h4>
+                    ${b.rating ? `<div style="white-space:nowrap">${starsHtml(b.rating)} <b>${b.rating}</b></div>` : ''}
+                </div>
+                <div class="bf-detail">${b.address}</div>
+                <div style="margin-top:0.3rem;display:flex;gap:4px;flex-wrap:wrap;align-items:center">
+                    <span class="bf-type">${b.cuisine_type}</span>
+                    <span class="bf-type">${b.days}</span>
+                    ${dist ? `<span class="bf-dist">${typeof dist==='number'?dist.toFixed(1):dist} mi</span>` : ''}
+                </div>
+                <div class="bf-prices">
+                    <div class="bf-price-item adult">
+                        <div class="amount">$${b.adult_price.toFixed(2)}</div>
+                        <div class="label">Adult</div>
+                    </div>
+                    ${b.weekend_price && b.weekend_price !== b.adult_price ? `
+                    <div class="bf-price-item weekend">
+                        <div class="amount">$${b.weekend_price.toFixed(2)}</div>
+                        <div class="label">Weekend</div>
+                    </div>` : ''}
+                    ${b.child_price ? `
+                    <div class="bf-price-item child">
+                        <div class="amount">$${b.child_price.toFixed(2)}</div>
+                        <div class="label">Kids</div>
+                    </div>` : ''}
+                </div>
+                <div style="margin-top:0.3rem;display:flex;justify-content:space-between;align-items:center">
+                    <div class="bf-detail">${b.time || ''}</div>
+                    ${b.phone ? `<div class="bf-detail">${b.phone}</div>` : ''}
+                </div>
+                ${b.notes ? `<div class="bf-detail" style="margin-top:0.3rem;font-style:italic;border-left:3px solid var(--purple-light);padding-left:0.4rem">${b.notes}</div>` : ''}
+            </div>`;
+        }).join('');
+    }
+
+    // ── Search ────────────────────────────────────────────────────────────
+    function doSearch() {
+        const q = document.getElementById('q').value.trim();
+        if (!q) {
+            document.getElementById('resultSection').classList.add('hidden');
+            document.getElementById('recSection').classList.add('hidden');
+            document.getElementById('homeSection').classList.remove('hidden');
+            return;
+        }
+
+        const product = findProduct(q);
+        if (!product) {
+            const alts = searchProducts(q);
+            document.getElementById('homeSection').classList.add('hidden');
+            document.getElementById('recSection').classList.add('hidden');
+            const sec = document.getElementById('resultSection');
+            sec.classList.remove('hidden');
+            if (alts.length) {
+                sec.innerHTML = `<div class="section"><p>No exact match for "<b>${q}</b>". Did you mean:</p><div class="chips" style="margin-top:0.5rem">${alts.map(a => `<button class="chip" onclick="document.getElementById('q').value='${a.name}';doSearch()" style="font-size:0.85rem;padding:4px 12px">${a.thumbnail||''} ${a.name}</button>`).join('')}</div></div>`;
+            } else {
+                sec.innerHTML = `<div class="section"><p>No results for "<b>${q}</b>". Try a different product name.</p></div>`;
+            }
+            return;
+        }
+        showProduct(product);
+    }
+
+    function showProduct(p) {
+        document.getElementById('homeSection').classList.add('hidden');
+        const prices = p.prices;
+        const minP = prices[0]?.price || 0, maxP = prices[prices.length-1]?.price || 1;
+        const range = maxP - minP || 1;
+
+        // Recommendation
+        let recHtml = '';
+        if (prices.length > 0) {
+            const scored = prices.map(pr => {
+                const store = storeById(pr.store_id);
+                const priceScore = (pr.price - minP) / range;
+                let distScore = 0.5;
+                if (userLat && store.lat) {
+                    const dists = prices.map(x => { const s=storeById(x.store_id); return s.lat?haversine(userLat,userLon,s.lat,s.lon):999; });
+                    const maxD = Math.max(...dists);
+                    distScore = haversine(userLat,userLon,store.lat,store.lon) / (maxD||1);
+                }
+                const ratingScore = 1 - ((store.rating||3)/5);
+                return { ...pr, store, score: priceScore*0.5 + distScore*0.3 + ratingScore*0.2 };
+            }).sort((a,b) => a.score - b.score);
+
+            const best = scored[0];
+            recHtml = `<div class="rec">
+                <h3>Best Overall Pick for "${p.name}"</h3>
+                <div class="rec-row">
+                    <div class="rec-name">${best.store.name}</div>
+                    <div class="rec-stat"><b>$${best.price.toFixed(2)}/${best.unit}</b><small>Price</small></div>
+                    ${userLat&&best.store.lat ? `<div class="rec-stat"><b>${haversine(userLat,userLon,best.store.lat,best.store.lon)} mi</b><small>Distance</small></div>` : ''}
+                    <div class="rec-stat"><b>${starsHtml(best.store.rating||0)} ${best.store.rating||'N/A'}</b><small>${best.store.reviews||0} reviews</small></div>
+                </div>
+                ${best.store.comment ? `<div class="rec-quote">"${best.store.comment}"</div>` : ''}
+            </div>`;
+        }
+        document.getElementById('recSection').innerHTML = recHtml;
+        document.getElementById('recSection').classList.remove('hidden');
+
+        let html = `<div class="section">
+            <div class="result-title"><span style="font-size:1.5rem;vertical-align:middle;margin-right:0.3rem">${p.thumbnail||''}</span>${vegBadge(p)}${p.name}</div>
+            <div class="result-aliases">Also known as: ${p.aliases.join(', ')}</div>`;
+
+        if (p.cheapest_store && prices.length > 1) {
+            html += `<div class="winner"><div>Cheapest at <span class="name">${p.cheapest_store}</span> — $${p.cheapest_price.toFixed(2)} / ${p.unit}</div>
+                ${p.savings > 0 ? `<span class="save-badge">Save $${p.savings.toFixed(2)}</span>` : ''}</div>`;
+        }
+
+        html += '<div class="card-list">';
+        prices.forEach((pr, i) => {
+            const store = storeById(pr.store_id);
+            const barPct = maxP !== minP ? ((pr.price - minP) / range * 60 + 40) : 40;
+            const isFirst = i === 0, isLast = i === prices.length - 1 && prices.length > 2;
+            html += `<div class="pcard ${isFirst?'best':''}">
+                <div>
+                    <div class="sname">${store.name} ${isFirst?'<span class="badge badge-g">Best Price</span>':''} ${isLast?'<span class="badge badge-r">Highest</span>':''}</div>
+                    <div class="raw">Listed as: ${pr.raw_name}</div>
+                    <div class="meta">
+                        ${store.rating ? starsHtml(store.rating)+` ${store.rating}` : ''}
+                        ${distHtml(store)}
+                    </div>
+                </div>
+                <div><div class="amt">$${pr.price.toFixed(2)}</div><div class="unit">/ ${pr.unit}</div></div>
+                <div><div class="bar" style="width:${Math.round(barPct)}%"></div></div>
+            </div>`;
+        });
+        html += '</div></div>';
+
+        document.getElementById('resultSection').innerHTML = html;
+        document.getElementById('resultSection').classList.remove('hidden');
+    }
+
+    // ── Geolocation ───────────────────────────────────────────────────────
+    function getLocation() {
+        if (!navigator.geolocation) { document.getElementById('locStatus').textContent='Not supported'; return; }
+        document.getElementById('locStatus').textContent = 'Getting location...';
+        document.getElementById('locBtn').disabled = true;
+        navigator.geolocation.getCurrentPosition(pos => {
+            userLat = pos.coords.latitude; userLon = pos.coords.longitude;
+            document.getElementById('locBar').classList.add('on');
+            document.getElementById('locStatus').textContent = `Location active (${userLat.toFixed(4)}, ${userLon.toFixed(4)}) — distances enabled`;
+            document.getElementById('locBtn').textContent = 'Update';
+            document.getElementById('locBtn').disabled = false;
+            buildStores();
+            if (document.getElementById('q').value) doSearch();
+        }, () => {
+            document.getElementById('locStatus').textContent = 'Location denied — tap to try again';
+            document.getElementById('locBtn').disabled = false;
+        });
+    }
+
+    init();
+    </script>
+</body>
+</html>
